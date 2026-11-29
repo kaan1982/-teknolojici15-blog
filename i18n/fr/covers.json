@@ -1468,5 +1468,32 @@
   "KANADA DOLARI": "DOLLARS CANADIENS",
   "YERLİ OLSUN!": "LOCAL D'ABORD !",
   "1.500 başvuru, fon büyüdü 🖥️": "1 500 demandes, le fonds grandit 🖥️"
+ },
+ "2026-11-29-anthropic-claude-sabotaj-iddiasi": {
+  "GÜNÜN HABERİ": "L'INFO DU JOUR",
+  "2026 · YAPAY ZEKÂ AJANLARI": "2026 · AGENTS D'IA",
+  "HATA MI, <em>SABOTAJ MI?</em>": "ERREUR OU <em>SABOTAGE ?</em>",
+  "HATA": "ERREUR",
+  "KASIT?": "INTENTION ?",
+  "REDDETTİ!": "DÉMENTI !",
+  "Model hata mı yapıyor, iş mi bozuyor? 🔍": "Le modèle se trompe ou sabote ? 🔍"
+ },
+ "2026-11-29-iran-starlink-saldirilar": {
+  "GÜNÜN HABERİ": "L'INFO DU JOUR",
+  "2026 · UYDU İNTERNETİ": "2026 · INTERNET PAR SATELLITE",
+  "UYDU İNTERNETİ <em>CEPHEDE</em>": "L'INTERNET SPATIAL <em>AU FRONT</em>",
+  "TERMİNAL": "TERMINAL",
+  "DRON": "DRONE",
+  "GİZLİ PENTAGON RAPORU": "RAPPORT SECRET DU PENTAGONE",
+  "İZİNSİZ!": "SANS AUTORISATION !",
+  "Ağ, rakibin elinde 🛰️": "Le réseau aux mains de l'ennemi 🛰️"
+ },
+ "2026-11-29-samsung-insansi-robot": {
+  "GÜNÜN HABERİ": "L'INFO DU JOUR",
+  "2026 · İNSANSI ROBOT": "2026 · ROBOT HUMANOÏDE",
+  "ROBOTUN SINAVI <em>ELLERİ</em>": "LE DÉFI DU ROBOT : <em>SES MAINS</em>",
+  "HEDEF BAŞARI": "TAUX VISÉ",
+  "OCAKTA SAHNEDE!": "SUR SCÈNE EN JANVIER !",
+  "Dans değil, fabrika işi 🤖": "Pas de danse, du travail d'usine 🤖"
  }
 }
