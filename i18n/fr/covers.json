@@ -1495,5 +1495,31 @@
   "HEDEF BAŞARI": "TAUX VISÉ",
   "OCAKTA SAHNEDE!": "SUR SCÈNE EN JANVIER !",
   "Dans değil, fabrika işi 🤖": "Pas de danse, du travail d'usine 🤖"
+ },
+ "2026-11-30-huang-kongre-cip-denetimi": {
+  "GÜNÜN HABERİ": "L'INFO DU JOUR",
+  "2026 · YAPAY ZEKÂ ÇİPLERİ": "2026 · PUCES D'IA",
+  "ÇİPLER ÇİN'E <em>KAÇTI MI?</em>": "PUCES PASSÉES <em>EN CHINE ?</em>",
+  "AI": "AI",
+  "SORGU HAFTASI": "SEMAINE D'AUDITIONS",
+  "Kongre'de 3 oturum, tek soru: çipler nerede? 🔒": "3 séances au Congrès, une question : où sont les puces ? 🔒"
+ },
+ "2026-11-30-rocket-new-kapaniyor": {
+  "GÜNÜN HABERİ": "L'INFO DU JOUR",
+  "2026 · YAPAY ZEKÂ KODLAMA": "2026 · CODAGE PAR IA",
+  "VIBE CODING <em>FİŞİ ÇEKİLDİ</em>": "VIBE CODING <em>DÉBRANCHÉ</em>",
+  "$ rocket export --all": "$ rocket export --all",
+  "KOD İNDİRİLİYOR...": "TÉLÉCHARGEMENT...",
+  "KAPANIŞ: 31.12.2026": "FERMETURE : 31/12/2026",
+  "KODUNU KURTAR!": "SAUVE TON CODE !",
+  "Platform kapanmadan kodunu indir 💾": "Télécharge ton code avant la fermeture 💾"
+ },
+ "2026-11-30-spacex-tesla-birlesme": {
+  "GÜNÜN HABERİ": "L'INFO DU JOUR",
+  "2026 · DEV BİRLEŞME": "2026 · MÉGAFUSION",
+  "ROKET + ARABA <em>TEK ŞİRKET?</em>": "FUSÉE + AUTO <em>UNE SEULE FIRME ?</em>",
+  "3,4 TRİLYON $<small>TOPLAM PİYASA DEĞERİ</small>": "3,4 BILLIONS $<small>VALEUR BOURSIÈRE TOTALE</small>",
+  "REKOR ADAYI!": "RECORD EN VUE !",
+  "Asıl kavga: kaç hisseye kaç hisse? 🚀": "Le vrai combat : combien d'actions pour combien ? 🚀"
  }
 }

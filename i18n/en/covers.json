@@ -1495,5 +1495,31 @@
   "HEDEF BAŞARI": "TARGET SUCCESS",
   "OCAKTA SAHNEDE!": "ON STAGE IN JANUARY!",
   "Dans değil, fabrika işi 🤖": "Not a dance, factory work 🤖"
+ },
+ "2026-11-30-huang-kongre-cip-denetimi": {
+  "GÜNÜN HABERİ": "TODAY'S NEWS",
+  "2026 · YAPAY ZEKÂ ÇİPLERİ": "2026 · AI CHIPS",
+  "ÇİPLER ÇİN'E <em>KAÇTI MI?</em>": "CHIPS SLIPPED <em>INTO CHINA?</em>",
+  "AI": "AI",
+  "SORGU HAFTASI": "HEARING WEEK",
+  "Kongre'de 3 oturum, tek soru: çipler nerede? 🔒": "3 sessions in Congress, one question: where are the chips? 🔒"
+ },
+ "2026-11-30-rocket-new-kapaniyor": {
+  "GÜNÜN HABERİ": "TODAY'S NEWS",
+  "2026 · YAPAY ZEKÂ KODLAMA": "2026 · AI CODING",
+  "VIBE CODING <em>FİŞİ ÇEKİLDİ</em>": "VIBE CODING <em>PLUG PULLED</em>",
+  "$ rocket export --all": "$ rocket export --all",
+  "KOD İNDİRİLİYOR...": "DOWNLOADING CODE...",
+  "KAPANIŞ: 31.12.2026": "SHUTDOWN: 12/31/2026",
+  "KODUNU KURTAR!": "SAVE YOUR CODE!",
+  "Platform kapanmadan kodunu indir 💾": "Download your code before the platform shuts down 💾"
+ },
+ "2026-11-30-spacex-tesla-birlesme": {
+  "GÜNÜN HABERİ": "TODAY'S NEWS",
+  "2026 · DEV BİRLEŞME": "2026 · MEGA MERGER",
+  "ROKET + ARABA <em>TEK ŞİRKET?</em>": "ROCKET + CAR <em>ONE COMPANY?</em>",
+  "3,4 TRİLYON $<small>TOPLAM PİYASA DEĞERİ</small>": "$3.4 TRILLION<small>COMBINED MARKET VALUE</small>",
+  "REKOR ADAYI!": "RECORD CANDIDATE!",
+  "Asıl kavga: kaç hisseye kaç hisse? 🚀": "The real fight: how many shares for how many? 🚀"
  }
 }
