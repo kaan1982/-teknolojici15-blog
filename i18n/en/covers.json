@@ -1625,5 +1625,36 @@
   "AI": "AI",
   "ACİL UYARI!": "URGENT WARNING!",
   "NSA ve 8 teknoloji devi aynı şeyi söylüyor 🔐": "The NSA and 8 tech giants say the same 🔐"
+ },
+ "2026-12-05-deepseek-acik-model-kirmizi-cizgi": {
+  "GÜNÜN HABERİ": "TODAY'S NEWS",
+  "2026 · AÇIK KAYNAK YZ": "2026 · OPEN SOURCE AI",
+  "AÇIK MODELE <em>KIRMIZI</em> ÇİZGİ": "A <em>RED</em> LINE FOR OPEN MODELS",
+  "SERBEST": "FREE",
+  "SIKI DENETİM": "STRICT REVIEW",
+  "KIRMIZI ÇİZGİ": "RED LINE",
+  "KİLİTLİ": "LOCKED",
+  "FREN!": "BRAKES!",
+  "Açık kaynağın şampiyonu neden fren yaptı? 🔒": "Why did the open source champion hit the brakes? 🔒"
+ },
+ "2026-12-05-linux-ipv6-guvenlik-duvari-acigi": {
+  "GÜNÜN HABERİ": "TODAY'S NEWS",
+  "2026 · LİNUX ÇEKİRDEĞİ": "2026 · LINUX KERNEL",
+  "21 YILDIR DUVARDA <em>DELİK</em> VAR": "21 YEAR <em>HOLE</em> IN THE WALL",
+  "UDP 53": "UDP 53",
+  "UDP 9999": "UDP 9999",
+  "u8: 255+1": "u8: 255+1",
+  "CVE-2026-139281": "CVE-2026-139281",
+  "HEMEN YAMALA!": "PATCH NOW!",
+  "Bir bayta sığmayan sayı yıllarca saklandı 🧱": "A number too big for one byte hid for years 🧱"
+ },
+ "2026-12-05-medgemma-2-cevrimdisi-saglik": {
+  "GÜNÜN HABERİ": "TODAY'S NEWS",
+  "2026 · SAĞLIK YZ": "2026 · HEALTH AI",
+  "DOKTORUN CEBİNDE <em>İNTERNETSİZ</em> YZ": "OFFLINE AI IN THE <em>DOCTOR'S</em> POCKET",
+  "ÇEVRİMDIŞI": "OFFLINE",
+  "AÇIK MODEL": "OPEN MODEL",
+  "ŞAKA DEĞİL!": "NO JOKE!",
+  "Hasta verisi telefondan hiç çıkmıyor 📱": "Patient data never leaves the phone 📱"
  }
 }

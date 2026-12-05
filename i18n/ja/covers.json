@@ -1625,5 +1625,36 @@
   "AI": "AI",
   "ACİL UYARI!": "緊急警告!",
   "NSA ve 8 teknoloji devi aynı şeyi söylüyor 🔐": "NSAとテック大手8社が同じ警告 🔐"
+ },
+ "2026-12-05-deepseek-acik-model-kirmizi-cizgi": {
+  "GÜNÜN HABERİ": "今日のニュース",
+  "2026 · AÇIK KAYNAK YZ": "2026 · オープンソースAI",
+  "AÇIK MODELE <em>KIRMIZI</em> ÇİZGİ": "オープンモデルに<em>レッドライン</em>",
+  "SERBEST": "自由",
+  "SIKI DENETİM": "厳格な審査",
+  "KIRMIZI ÇİZGİ": "レッドライン",
+  "KİLİTLİ": "ロック",
+  "FREN!": "ブレーキ!",
+  "Açık kaynağın şampiyonu neden fren yaptı? 🔒": "オープンソースの旗手はなぜ減速? 🔒"
+ },
+ "2026-12-05-linux-ipv6-guvenlik-duvari-acigi": {
+  "GÜNÜN HABERİ": "今日のニュース",
+  "2026 · LİNUX ÇEKİRDEĞİ": "2026 · Linuxカーネル",
+  "21 YILDIR DUVARDA <em>DELİK</em> VAR": "21年間、壁に<em>穴</em>",
+  "UDP 53": "UDP 53",
+  "UDP 9999": "UDP 9999",
+  "u8: 255+1": "u8: 255+1",
+  "CVE-2026-139281": "CVE-2026-139281",
+  "HEMEN YAMALA!": "今すぐパッチ!",
+  "Bir bayta sığmayan sayı yıllarca saklandı 🧱": "1バイトに収まらない数が何年も潜んでいた 🧱"
+ },
+ "2026-12-05-medgemma-2-cevrimdisi-saglik": {
+  "GÜNÜN HABERİ": "今日のニュース",
+  "2026 · SAĞLIK YZ": "2026 · 医療AI",
+  "DOKTORUN CEBİNDE <em>İNTERNETSİZ</em> YZ": "医師のポケットに<em>オフライン</em>AI",
+  "ÇEVRİMDIŞI": "オフライン",
+  "AÇIK MODEL": "オープンモデル",
+  "ŞAKA DEĞİL!": "冗談じゃない!",
+  "Hasta verisi telefondan hiç çıkmıyor 📱": "患者データはスマホから出ない 📱"
  }
 }

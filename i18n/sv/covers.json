@@ -1625,5 +1625,36 @@
   "AI": "AI",
   "ACİL UYARI!": "AKUT VARNING!",
   "NSA ve 8 teknoloji devi aynı şeyi söylüyor 🔐": "NSA och 8 teknikjättar säger samma sak 🔐"
+ },
+ "2026-12-05-deepseek-acik-model-kirmizi-cizgi": {
+  "GÜNÜN HABERİ": "DAGENS NYHET",
+  "2026 · AÇIK KAYNAK YZ": "2026 · ÖPPEN AI",
+  "AÇIK MODELE <em>KIRMIZI</em> ÇİZGİ": "<em>RÖD</em> LINJE FÖR ÖPPNA MODELLER",
+  "SERBEST": "FRITT",
+  "SIKI DENETİM": "STRÄNG GRANSKNING",
+  "KIRMIZI ÇİZGİ": "RÖD LINJE",
+  "KİLİTLİ": "LÅST",
+  "FREN!": "BROMS!",
+  "Açık kaynağın şampiyonu neden fren yaptı? 🔒": "Varför bromsar öppen källkods mästare? 🔒"
+ },
+ "2026-12-05-linux-ipv6-guvenlik-duvari-acigi": {
+  "GÜNÜN HABERİ": "DAGENS NYHET",
+  "2026 · LİNUX ÇEKİRDEĞİ": "2026 · LINUXKÄRNAN",
+  "21 YILDIR DUVARDA <em>DELİK</em> VAR": "ETT <em>HÅL</em> I MUREN I 21 ÅR",
+  "UDP 53": "UDP 53",
+  "UDP 9999": "UDP 9999",
+  "u8: 255+1": "u8: 255+1",
+  "CVE-2026-139281": "CVE-2026-139281",
+  "HEMEN YAMALA!": "PATCHA NU!",
+  "Bir bayta sığmayan sayı yıllarca saklandı 🧱": "Ett tal för stort för en byte gömde sig i åratal 🧱"
+ },
+ "2026-12-05-medgemma-2-cevrimdisi-saglik": {
+  "GÜNÜN HABERİ": "DAGENS NYHET",
+  "2026 · SAĞLIK YZ": "2026 · VÅRD-AI",
+  "DOKTORUN CEBİNDE <em>İNTERNETSİZ</em> YZ": "AI <em>UTAN NÄT</em> I LÄKARENS FICKA",
+  "ÇEVRİMDIŞI": "OFFLINE",
+  "AÇIK MODEL": "ÖPPEN MODELL",
+  "ŞAKA DEĞİL!": "INGET SKÄMT!",
+  "Hasta verisi telefondan hiç çıkmıyor 📱": "Patientdata lämnar aldrig telefonen 📱"
  }
 }

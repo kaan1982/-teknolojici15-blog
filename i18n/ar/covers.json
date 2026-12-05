@@ -1625,5 +1625,36 @@
   "AI": "AI",
   "ACİL UYARI!": "تحذير عاجل!",
   "NSA ve 8 teknoloji devi aynı şeyi söylüyor 🔐": "NSA و8 عمالقة تقنية يقولون الشيء نفسه 🔐"
+ },
+ "2026-12-05-deepseek-acik-model-kirmizi-cizgi": {
+  "GÜNÜN HABERİ": "خبر اليوم",
+  "2026 · AÇIK KAYNAK YZ": "2026 · ذكاء اصطناعي مفتوح",
+  "AÇIK MODELE <em>KIRMIZI</em> ÇİZGİ": "<em>خط أحمر</em> للنماذج المفتوحة",
+  "SERBEST": "حر",
+  "SIKI DENETİM": "تدقيق صارم",
+  "KIRMIZI ÇİZGİ": "خط أحمر",
+  "KİLİTLİ": "مقفل",
+  "FREN!": "فرامل!",
+  "Açık kaynağın şampiyonu neden fren yaptı? 🔒": "لماذا ضغط بطل المصدر المفتوح على الفرامل؟ 🔒"
+ },
+ "2026-12-05-linux-ipv6-guvenlik-duvari-acigi": {
+  "GÜNÜN HABERİ": "خبر اليوم",
+  "2026 · LİNUX ÇEKİRDEĞİ": "2026 · نواة لينكس",
+  "21 YILDIR DUVARDA <em>DELİK</em> VAR": "<em>ثغرة</em> في الجدار منذ 21 عامًا",
+  "UDP 53": "UDP 53",
+  "UDP 9999": "UDP 9999",
+  "u8: 255+1": "u8: 255+1",
+  "CVE-2026-139281": "CVE-2026-139281",
+  "HEMEN YAMALA!": "حدّث الآن!",
+  "Bir bayta sığmayan sayı yıllarca saklandı 🧱": "رقم لا يتسع له بايت واحد اختبأ لسنوات 🧱"
+ },
+ "2026-12-05-medgemma-2-cevrimdisi-saglik": {
+  "GÜNÜN HABERİ": "خبر اليوم",
+  "2026 · SAĞLIK YZ": "2026 · ذكاء صحي",
+  "DOKTORUN CEBİNDE <em>İNTERNETSİZ</em> YZ": "ذكاء اصطناعي <em>بلا إنترنت</em> في جيب الطبيب",
+  "ÇEVRİMDIŞI": "دون اتصال",
+  "AÇIK MODEL": "نموذج مفتوح",
+  "ŞAKA DEĞİL!": "ليست مزحة!",
+  "Hasta verisi telefondan hiç çıkmıyor 📱": "بيانات المريض لا تغادر الهاتف أبدًا 📱"
  }
 }

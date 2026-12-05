@@ -1625,5 +1625,36 @@
   "AI": "IA",
   "ACİL UYARI!": "ALERTE URGENTE !",
   "NSA ve 8 teknoloji devi aynı şeyi söylüyor 🔐": "La NSA et 8 géants de la tech disent pareil 🔐"
+ },
+ "2026-12-05-deepseek-acik-model-kirmizi-cizgi": {
+  "GÜNÜN HABERİ": "ACTU DU JOUR",
+  "2026 · AÇIK KAYNAK YZ": "2026 · IA OPEN SOURCE",
+  "AÇIK MODELE <em>KIRMIZI</em> ÇİZGİ": "LIGNE <em>ROUGE</em> POUR L'IA OUVERTE",
+  "SERBEST": "LIBRE",
+  "SIKI DENETİM": "CONTRÔLE STRICT",
+  "KIRMIZI ÇİZGİ": "LIGNE ROUGE",
+  "KİLİTLİ": "VERROUILLÉ",
+  "FREN!": "FREIN !",
+  "Açık kaynağın şampiyonu neden fren yaptı? 🔒": "Pourquoi le champion de l'open source freine ? 🔒"
+ },
+ "2026-12-05-linux-ipv6-guvenlik-duvari-acigi": {
+  "GÜNÜN HABERİ": "ACTU DU JOUR",
+  "2026 · LİNUX ÇEKİRDEĞİ": "2026 · NOYAU LINUX",
+  "21 YILDIR DUVARDA <em>DELİK</em> VAR": "21 ANS, UN <em>TROU</em> DANS LE MUR",
+  "UDP 53": "UDP 53",
+  "UDP 9999": "UDP 9999",
+  "u8: 255+1": "u8: 255+1",
+  "CVE-2026-139281": "CVE-2026-139281",
+  "HEMEN YAMALA!": "PATCHEZ VITE !",
+  "Bir bayta sığmayan sayı yıllarca saklandı 🧱": "Un nombre trop grand pour un octet caché des années 🧱"
+ },
+ "2026-12-05-medgemma-2-cevrimdisi-saglik": {
+  "GÜNÜN HABERİ": "ACTU DU JOUR",
+  "2026 · SAĞLIK YZ": "2026 · IA SANTÉ",
+  "DOKTORUN CEBİNDE <em>İNTERNETSİZ</em> YZ": "UNE IA <em>HORS LIGNE</em> POUR MÉDECINS",
+  "ÇEVRİMDIŞI": "HORS LIGNE",
+  "AÇIK MODEL": "MODÈLE OUVERT",
+  "ŞAKA DEĞİL!": "SANS BLAGUE !",
+  "Hasta verisi telefondan hiç çıkmıyor 📱": "Les données du patient restent dans le téléphone 📱"
  }
 }

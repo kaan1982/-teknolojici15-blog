@@ -1,0 +1,52 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><link rel="stylesheet" href="../base.css">
+<style>
+.cv{--bg:#031A0C;--ink:#C9FFD6;--acc:#39FF7A}
+.glow{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 55%,#0A3B1C 0%,#031A0C 70%)}
+.k{position:absolute;left:56px;top:190px;color:#39FF7A}
+.t{position:absolute;left:56px;right:56px;top:258px;font-size:134px;color:#C9FFD6;text-shadow:0 0 22px rgb(57 255 122/.35)}
+.t em{font-style:normal;color:#39FF7A;display:block}
+.art{position:absolute;left:50px;right:50px;top:760px;height:800px}
+.st{color:#031A0C;left:470px;top:1610px;font-size:56px;background:#39FF7A;border-color:#031A0C;transform:rotate(-6deg)}
+.cv__foot{color:#C9FFD6}
+.mono{font-family:V,monospace;font-size:46px;fill:#39FF7A}
+</style></head><body><div class="cv scan">
+<div class="glow"></div>
+<div class="cv__top"><div class="cv__brand"><img src="../../../public/img/brand/mark.png">TEKNOLOJİCİ<b>15</b></div><div class="cv__tag">GÜNÜN HABERİ</div></div>
+<div class="cv__kicker k">2026 · LİNUX ÇEKİRDEĞİ</div>
+<div class="cv__title t">21 YILDIR DUVARDA <em>DELİK</em> VAR</div>
+<svg class="art" viewBox="0 0 980 800">
+  <!-- terminal frame -->
+  <rect x="10" y="10" width="960" height="780" rx="24" fill="#021208" stroke="#39FF7A" stroke-width="6"/>
+  <rect x="10" y="10" width="960" height="64" rx="24" fill="#0A3B1C"/>
+  <g fill="#39FF7A"><circle cx="60" cy="42" r="12"/><circle cx="100" cy="42" r="12" opacity=".6"/><circle cx="140" cy="42" r="12" opacity=".3"/></g>
+  <!-- brick firewall -->
+  <g fill="none" stroke="#39FF7A" stroke-width="5">
+    <rect x="420" y="120" width="140" height="620"/>
+    <path d="M420 190 H560 M420 260 H560 M420 330 H560 M420 400 H560 M420 470 H560 M420 540 H560 M420 610 H560 M420 680 H560"/>
+    <path d="M490 120 V190 M455 190 V260 M525 190 V260 M490 260 V330 M455 330 V400 M525 330 V400 M490 540 V610 M455 610 V680 M525 610 V680 M490 680 V740"/>
+  </g>
+  <!-- the hole -->
+  <rect x="425" y="405" width="130" height="130" fill="#021208"/>
+  <path d="M425 405 l20 30 l-20 25 M555 410 l-25 30 l25 30" stroke="#39FF7A" stroke-width="4" fill="none"/>
+  <!-- packet left -->
+  <g transform="translate(60 400)">
+    <rect width="260" height="140" rx="10" fill="#39FF7A"/>
+    <text x="130" y="90" text-anchor="middle" font-family="V,monospace" font-size="62" fill="#031A0C">UDP 53</text>
+  </g>
+  <path d="M330 470 H410" stroke="#39FF7A" stroke-width="8" stroke-dasharray="16 12"/>
+  <path d="M570 470 H640" stroke="#FF4B4B" stroke-width="8" stroke-dasharray="16 12"/>
+  <polygon points="640,450 680,470 640,490" fill="#FF4B4B"/>
+  <!-- packet right -->
+  <g transform="translate(690 400)">
+    <rect width="260" height="140" rx="10" fill="none" stroke="#FF4B4B" stroke-width="8"/>
+    <text x="130" y="90" text-anchor="middle" font-family="V,monospace" font-size="62" fill="#FF4B4B">UDP 9999</text>
+  </g>
+  <!-- overflow counter -->
+  <text class="mono" x="60" y="190">u8: 255+1</text>
+  <text class="mono" x="60" y="250" fill="#FF4B4B">= 0 ?!</text>
+  <text class="mono" x="610" y="700">CVE-2026-139281</text>
+  <text class="mono" x="60" y="700">&gt; 2006_</text>
+</svg>
+<div class="cv__stamp st">HEMEN YAMALA!</div>
+<div class="cv__foot">Bir bayta sığmayan sayı yıllarca saklandı 🧱</div>
+</div></body></html>

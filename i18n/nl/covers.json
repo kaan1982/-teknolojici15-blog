@@ -1625,5 +1625,36 @@
   "AI": "AI",
   "ACİL UYARI!": "DRINGEND!",
   "NSA ve 8 teknoloji devi aynı şeyi söylüyor 🔐": "NSA en 8 techreuzen zeggen hetzelfde 🔐"
+ },
+ "2026-12-05-deepseek-acik-model-kirmizi-cizgi": {
+  "GÜNÜN HABERİ": "NIEUWS VAN DE DAG",
+  "2026 · AÇIK KAYNAK YZ": "2026 · OPENSOURCE-AI",
+  "AÇIK MODELE <em>KIRMIZI</em> ÇİZGİ": "<em>RODE</em> LIJN VOOR OPEN MODELLEN",
+  "SERBEST": "VRIJ",
+  "SIKI DENETİM": "STRENGE TOETS",
+  "KIRMIZI ÇİZGİ": "RODE LIJN",
+  "KİLİTLİ": "OP SLOT",
+  "FREN!": "REMMEN!",
+  "Açık kaynağın şampiyonu neden fren yaptı? 🔒": "Waarom remt de opensourcekampioen af? 🔒"
+ },
+ "2026-12-05-linux-ipv6-guvenlik-duvari-acigi": {
+  "GÜNÜN HABERİ": "NIEUWS VAN DE DAG",
+  "2026 · LİNUX ÇEKİRDEĞİ": "2026 · LINUX-KERNEL",
+  "21 YILDIR DUVARDA <em>DELİK</em> VAR": "AL 21 JAAR EEN <em>GAT</em> IN DE MUUR",
+  "UDP 53": "UDP 53",
+  "UDP 9999": "UDP 9999",
+  "u8: 255+1": "u8: 255+1",
+  "CVE-2026-139281": "CVE-2026-139281",
+  "HEMEN YAMALA!": "NU PATCHEN!",
+  "Bir bayta sığmayan sayı yıllarca saklandı 🧱": "Een getal te groot voor één byte, jarenlang verstopt 🧱"
+ },
+ "2026-12-05-medgemma-2-cevrimdisi-saglik": {
+  "GÜNÜN HABERİ": "NIEUWS VAN DE DAG",
+  "2026 · SAĞLIK YZ": "2026 · ZORG-AI",
+  "DOKTORUN CEBİNDE <em>İNTERNETSİZ</em> YZ": "<em>OFFLINE</em> AI IN DE ZAK VAN DE ARTS",
+  "ÇEVRİMDIŞI": "OFFLINE",
+  "AÇIK MODEL": "OPEN MODEL",
+  "ŞAKA DEĞİL!": "GEEN GRAP!",
+  "Hasta verisi telefondan hiç çıkmıyor 📱": "Patiëntgegevens verlaten de telefoon nooit 📱"
  }
 }
