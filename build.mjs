@@ -485,7 +485,7 @@ function article(p, list) {
     { '@context': 'https://schema.org', '@type': isNews ? 'NewsArticle' : 'BlogPosting', headline: p.title, description: p.excerpt, datePublished: p.date, dateModified: p.date, inLanguage: p.translated ? L.tag : 'tr-TR', mainEntityOfPage: { '@type': 'WebPage', '@id': SITE + p.url }, isPartOf: { '@id': SITE + u('/') + '#site' }, url: SITE + p.url, image: p.cover ? SITE + p.cover : SITE + '/img/og.jpg', author: { '@type': 'Organization', '@id': SITE + '/#org', name: 'Teknolojici15', url: SITE + '/' }, publisher: ORG, articleSection: p.category, citation: p.sources.filter((s) => isWebUrl(s.url)).map((s) => ({ '@type': 'CreativeWork', name: s.title, url: s.url })), ...(p.year < 2026 ? { about: { '@type': 'Thing', name: p.title, temporalCoverage: p.yearLabel } } : {}) },
     { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: crumbs.map(([n, u], k) => ({ '@type': 'ListItem', position: k + 1, name: n, item: SITE + u })) },
   ];
-  return `${head({ title: ttl(p.title), desc: p.excerpt, url: p.path, image: p.cover || null, type: 'article', jsonld, alt: LOCALES.filter((loc) => hasUI(loc) && hasTranslation(loc, p)), noindex: !p.translated, kind: p.kind, slug: p.slug, ads: p.translated, extra: `<meta property="article:published_time" content="${p.date}"><meta property="article:section" content="${esc(p.category)}">` })}
+  return `${head({ title: ttl(p.title), desc: p.excerpt, url: p.path, image: p.cover || null, type: 'article', jsonld, alt: LOCALES.filter((loc) => hasUI(loc) && hasTranslation(loc, p)), noindex: !p.translated || p.kind === 'news', kind: p.kind, slug: p.slug, ads: p.translated, extra: `<meta property="article:published_time" content="${p.date}"><meta property="article:section" content="${esc(p.category)}">` })}
 <body class="post${isAI ? ' post--manual' : ''}${isNews ? ' post--news' : ''}">
 ${chrome(isAI ? 'ai' : isNews ? 'haber' : 'dizin', p)}
 <main id="icerik" class="post__wrap">
@@ -553,7 +553,7 @@ function newsIndex() {
   for (const n of news) (byDay[n.date] ||= []).push(n);
   const jsonld = [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: `${T.navNews} · Teknolojici15`, url: SITE + u('/haber/'), inLanguage: L.tag, hasPart: news.slice(0, 30).map((p) => ({ '@type': 'NewsArticle', headline: p.title, url: SITE + p.url, datePublished: p.date })) },
     { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [[T.home, u('/')], [T.navNews, u('/haber/')]].map(([n, x], k) => ({ '@type': 'ListItem', position: k + 1, name: n, item: SITE + x })) }];
-  return `${head({ title: ttl(T.newsTitle), desc: T.newsDesc, url: '/haber/', jsonld, kind: 'news_index' })}
+  return `${head({ title: ttl(T.newsTitle), desc: T.newsDesc, url: '/haber/', jsonld, kind: 'news_index', noindex: true })}
 <body class="post newspage">
 ${chrome('haber', '/haber/')}
 <main id="icerik" class="post__wrap">
@@ -648,9 +648,8 @@ const smUrls = sitemapLocs.flatMap((loc) => {
   const k = loc.code === 'tr' ? 0 : 1; // Turkish originals first, slightly higher priority
   return [
     [loc.prefix + '/', maxDate(all), k ? '0.7' : '1.0'],
-    [loc.prefix + '/haber/', maxDate(news), k ? '0.6' : '0.9'],
     [loc.prefix + '/yapay-zeka/', maxDate(ai), k ? '0.6' : '0.9'],
-    ...all.filter((p) => hasTranslation(loc, p)).map((p) => [loc.prefix + p.path, p.date, k ? '0.6' : '0.8']),
+    ...all.filter((p) => p.kind !== 'news' && hasTranslation(loc, p)).map((p) => [loc.prefix + p.path, p.date, k ? '0.6' : '0.8']),
     ...(GOOGLE ? [[loc.prefix + '/gizlilik/', '', '0.2']] : []),
     ['/hakkimizda/', '', '0.3'], ['/iletisim/', '', '0.3'],
   ];
