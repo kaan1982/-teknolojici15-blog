@@ -1656,5 +1656,37 @@
   "AÇIK MODEL": "OPEN MODEL",
   "ŞAKA DEĞİL!": "GEEN GRAP!",
   "Hasta verisi telefondan hiç çıkmıyor 📱": "Patiëntgegevens verlaten de telefoon nooit 📱"
+ },
+ "2026-12-06-nvidia-10q-gecikme-kontrol-zaafi": {
+  "GÜNÜN HABERİ": "NIEUWS VAN DE DAG",
+  "2026 · ÇİP DEVİ": "2026 · CHIPREUS",
+  "NVIDIA RAPORU <em>GECİKTİ</em>": "NVIDIA-RAPPORT <em>VERTRAAGD</em>",
+  "10-Q": "10-Q",
+  "KONTROL": "CONTROLE",
+  "ARALIK": "DECEMBER",
+  "YENİ TARİH": "NIEUWE DATUM",
+  "HİSSE -%7,8": "AANDEEL -7,8%",
+  "NASIL YANİ?": "HOE BEDOEL JE?",
+  "Şirket kendi yönetimini suçladı 📉": "Bedrijf beschuldigt eigen top 📉"
+ },
+ "2026-12-06-openai-poincare-sanisi": {
+  "GÜNÜN HABERİ": "NIEUWS VAN DE DAG",
+  "2026 · MATEMATİK YZ": "2026 · WISKUNDE-AI",
+  "YZ ÜNLÜ SANIYI <em>ÇÜRÜTTÜ MÜ?</em>": "AI <em>WEERLEGT</em> BEROEMD VERMOEDEN?",
+  "KÜRE": "BOL",
+  "EGZOTİK": "EXOTISCH",
+  "4 BOYUT": "4 DIMENSIES",
+  "HENÜZ ONAYSIZ!": "NOG ONBEVESTIGD!",
+  "Uzmanlar kanıtı henüz doğrulamadı 🧮": "Experts hebben het bewijs nog niet bevestigd 🧮"
+ },
+ "2026-12-06-qwen4-dizustu-acik-model": {
+  "GÜNÜN HABERİ": "NIEUWS VAN DE DAG",
+  "2026 · AÇIK MODEL": "2026 · OPEN MODEL",
+  "DEV YZ <em>DİZÜSTÜNE</em> SIĞDI": "REUZEN-AI PAST <em>OP LAPTOP</em>",
+  "1M TOKEN": "1M TOKENS",
+  "24 GB RAM": "24 GB RAM",
+  "35 MİLYARDAN 3'Ü ÇALIŞIR": "VAN 35 MILJARD WERKEN ER 3",
+  "ŞAKA DEĞİL!": "GEEN GRAP!",
+  "Veri bilgisayarından hiç çıkmıyor 💻": "Je gegevens verlaten je computer nooit 💻"
  }
 }

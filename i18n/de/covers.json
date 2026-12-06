@@ -1656,5 +1656,37 @@
   "AÇIK MODEL": "OFFENES MODELL",
   "ŞAKA DEĞİL!": "KEIN SCHERZ!",
   "Hasta verisi telefondan hiç çıkmıyor 📱": "Patientendaten verlassen nie das Handy 📱"
+ },
+ "2026-12-06-nvidia-10q-gecikme-kontrol-zaafi": {
+  "GÜNÜN HABERİ": "NEWS DES TAGES",
+  "2026 · ÇİP DEVİ": "2026 · CHIPRIESE",
+  "NVIDIA RAPORU <em>GECİKTİ</em>": "NVIDIA-BERICHT <em>VERSPÄTET</em>",
+  "10-Q": "10-Q",
+  "KONTROL": "KONTROLLE",
+  "ARALIK": "DEZ.",
+  "YENİ TARİH": "NEUER TERMIN",
+  "HİSSE -%7,8": "AKTIE -7,8 %",
+  "NASIL YANİ?": "WIE BITTE?",
+  "Şirket kendi yönetimini suçladı 📉": "Der Konzern belastet die eigene Führung 📉"
+ },
+ "2026-12-06-openai-poincare-sanisi": {
+  "GÜNÜN HABERİ": "NEWS DES TAGES",
+  "2026 · MATEMATİK YZ": "2026 · MATHE-KI",
+  "YZ ÜNLÜ SANIYI <em>ÇÜRÜTTÜ MÜ?</em>": "KI <em>WIDERLEGT</em> BERÜHMTE VERMUTUNG?",
+  "KÜRE": "KUGEL",
+  "EGZOTİK": "EXOTISCH",
+  "4 BOYUT": "4D",
+  "HENÜZ ONAYSIZ!": "NOCH UNBESTÄTIGT!",
+  "Uzmanlar kanıtı henüz doğrulamadı 🧮": "Experten haben den Beweis noch nicht geprüft 🧮"
+ },
+ "2026-12-06-qwen4-dizustu-acik-model": {
+  "GÜNÜN HABERİ": "NEWS DES TAGES",
+  "2026 · AÇIK MODEL": "2026 · OFFENES MODELL",
+  "DEV YZ <em>DİZÜSTÜNE</em> SIĞDI": "RIESEN-KI PASST AUF DEN <em>LAPTOP</em>",
+  "1M TOKEN": "1M TOKEN",
+  "24 GB RAM": "24 GB RAM",
+  "35 MİLYARDAN 3'Ü ÇALIŞIR": "NUR 3 VON 35 MRD. AKTIV",
+  "ŞAKA DEĞİL!": "KEIN SCHERZ!",
+  "Veri bilgisayarından hiç çıkmıyor 💻": "Daten verlassen nie deinen Rechner 💻"
  }
 }
