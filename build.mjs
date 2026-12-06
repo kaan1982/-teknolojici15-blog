@@ -226,7 +226,10 @@ function head({ title, desc, url, image, type = 'website', jsonld = [], extra = 
   const canon = SITE + L.prefix + url;
   const is404 = kind === '404'; // error pages: noindex, no canonical/hreflang pointing at a URL that does not exist
   if (is404) noindex = true;
-  const alts = is404 ? [] : (alt || LOCALES.filter(hasUI)).filter((loc) => !ONLY || ONLY.includes(loc.code));
+  // AdSense "low value content": machine translations are kept for readers but not indexed and carry no ads;
+  // only the Turkish originals are in the index, so no hreflang alternates are emitted.
+  if (L.code !== 'tr') { noindex = true; ads = false; }
+  const alts = [];
   const img = image ? SITE + image : SITE + '/img/og.jpg';
   desc = clip(desc);
   return `<!doctype html>
@@ -239,7 +242,7 @@ function head({ title, desc, url, image, type = 'website', jsonld = [], extra = 
 ${is404 ? '' : `<link rel="canonical" href="${canon}">`}
 <meta name="theme-color" content="#0D0B20">
 <meta name="robots" content="${noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large'}">
-${alts.map((loc) => `<link rel="alternate" hreflang="${loc.tag}" href="${SITE}${loc.prefix}${url}">`).join('')}${is404 ? '' : `<link rel="alternate" hreflang="x-default" href="${SITE}${url}">`}${is404 ? '' : `<script src="/js/lang.js?v=${ASSET_V('public/js/lang.js')}"></script>`}
+${is404 ? '' : `<script src="/js/lang.js?v=${ASSET_V('public/js/lang.js')}"></script>`}
 <meta property="og:type" content="${type}"><meta property="og:site_name" content="Teknolojici15"><meta property="og:locale" content="${ogLocale(L)}">${alts.filter((loc) => loc !== L).map((loc) => `<meta property="og:locale:alternate" content="${ogLocale(loc)}">`).join('')}
 <meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}">${is404 ? '' : `<meta property="og:url" content="${canon}">`}<meta property="og:image" content="${img}">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(title)}"><meta name="twitter:description" content="${esc(desc)}"><meta name="twitter:image" content="${img}">
@@ -292,7 +295,7 @@ function deck({ year = '2026', title = 'Teknolojici15', prev = null, next = null
 const footer = () => `<footer class="foot">
   <p class="foot__mark notranslate" translate="no">${mark}<span>TEKNOLOJİCİ<b>15</b></span></p>
   <p>${esc(T.footTag)}</p>
-  <p class="foot__links"><a href="${u('/')}">${esc(T.home)}</a><a href="${u('/haber/')}">${esc(T.dailyNews)}</a><a href="${u('/yapay-zeka/')}">${esc(T.aiGuide)}</a><a href="${u('/#dizin')}">${esc(T.navAll)}</a><a href="/feed.xml">RSS</a><a href="${IG}" target="_blank" rel="noopener noreferrer">@teknolojici15</a>${GOOGLE ? `<a href="${u('/gizlilik/')}">${esc(T.privacy)}</a>` : ''}${ADS ? `<a href="#" data-cookie-settings hidden>${esc(T.cookieSettings)}</a>` : ''}</p>
+  <p class="foot__links"><a href="${u('/')}">${esc(T.home)}</a><a href="${u('/haber/')}">${esc(T.dailyNews)}</a><a href="${u('/yapay-zeka/')}">${esc(T.aiGuide)}</a><a href="${u('/#dizin')}">${esc(T.navAll)}</a><a href="/feed.xml">RSS</a><a href="${IG}" target="_blank" rel="noopener noreferrer">@teknolojici15</a><a href="/hakkimizda/">Hakkımızda</a><a href="/iletisim/">İletişim</a>${GOOGLE ? `<a href="${u('/gizlilik/')}">${esc(T.privacy)}</a>` : ''}${ADS ? `<a href="#" data-cookie-settings hidden>${esc(T.cookieSettings)}</a>` : ''}</p>
 </footer>`;
 // cache-busting: browsers fetch the new CSS/JS as soon as a deploy changes them
 function ASSET_V(f) { try { return crypto.createHash('sha1').update(fs.readFileSync(path.join(ROOT, f))).digest('hex').slice(0, 8); } catch (e) { return '1'; } }
@@ -583,6 +586,24 @@ ${scripts(false)}
 </body></html>`;
 }
 
+// Turkish-only static pages (About, Contact): content/sayfalar/<slug>.md
+function staticPage(slug) {
+  const { data, content } = matter(read(path.join(ROOT, 'content', 'sayfalar', slug + '.md')));
+  const url = '/' + slug + '/';
+  const jsonld = [{ '@context': 'https://schema.org', '@type': slug === 'iletisim' ? 'ContactPage' : 'AboutPage', name: data.title, url: SITE + url, publisher: ORG }];
+  return `${head({ title: ttl(data.title), desc: data.excerpt, url, kind: 'page', ads: false, jsonld })}
+<body class="post">
+${chrome('', url)}
+<main id="icerik" class="post__wrap">
+  <header class="post__head"><h1 class="post__h">${esc(data.title)}</h1></header>
+  <article class="prose">${md(content)}</article>
+</main>
+${footer()}
+${deck({ year: '2026', title: data.title, mode: 'page' })}
+${scripts(false)}
+</body></html>`;
+}
+
 function notFound() {
   return `${head({ title: ttl(T.nfTitle), desc: T.nfDesc, url: '/404', kind: '404', ads: false })}
 <body class="post">${chrome('', '/')}<main id="icerik" class="post__wrap nf"><p class="label"><span>${esc(T.nfErr)}</span><span>${esc(T.nfNoTape)}</span></p><h1 class="post__h">${esc(T.nfH1)}</h1><p class="post__lede">${esc(T.nfP1)} <a href="${u('/')}">${esc(T.nfBack)}</a> ${esc(T.nfOr)} <a href="${u('/#dizin')}">${esc(T.nfAll)}</a>.</p></main>${footer()}${deck({ year: '404', title: T.nfTitle })}${scripts(false)}</body></html>`;
@@ -610,6 +631,7 @@ for (const loc of LOCALES) {
   write(path.join(D, 'haber', 'index.html'), newsIndex());
   write(path.join(D, 'yapay-zeka', 'index.html'), aiHub());
   if (GOOGLE) write(path.join(D, 'gizlilik', 'index.html'), privacy());
+  if (loc.code === 'tr') for (const sp of ['hakkimizda', 'iletisim']) write(path.join(D, sp, 'index.html'), staticPage(sp));
   if (loc.code === 'tr') write(path.join(OUT, '404.html'), notFound()); else write(path.join(D, '404.html'), notFound());
   built.push(`${loc.code}:${all.filter((p) => p.translated).length}/${all.length}`);
 }
@@ -619,7 +641,7 @@ if (GOOGLE) write(path.join(OUT, 'js', 'g.js'), read(path.join(ROOT, 'tools', 'g
 if (ADS) write(path.join(OUT, 'ads.txt'), `google.com, ${ADS.replace('ca-', '')}, DIRECT, f08c47fec0942fa0\n`);
 // lastmod = the newest content date a page shows (not the build day), so crawlers only re-fetch on real changes
 const maxDate = (list) => list.reduce((m, p) => (p.date > m ? p.date : m), '');
-const sitemapLocs = LOCALES.filter((loc) => hasUI(loc) && (!ONLY || ONLY.includes(loc.code)));
+const sitemapLocs = LOCALES.filter((loc) => loc.code === 'tr' && hasUI(loc) && (!ONLY || ONLY.includes(loc.code)));
 const smUrls = sitemapLocs.flatMap((loc) => {
   const k = loc.code === 'tr' ? 0 : 1; // Turkish originals first, slightly higher priority
   return [
@@ -628,13 +650,14 @@ const smUrls = sitemapLocs.flatMap((loc) => {
     [loc.prefix + '/yapay-zeka/', maxDate(ai), k ? '0.6' : '0.9'],
     ...all.filter((p) => hasTranslation(loc, p)).map((p) => [loc.prefix + p.path, p.date, k ? '0.6' : '0.8']),
     ...(GOOGLE ? [[loc.prefix + '/gizlilik/', '', '0.2']] : []),
+    ['/hakkimizda/', '', '0.3'], ['/iletisim/', '', '0.3'],
   ];
 });
 write(path.join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${smUrls.map(([x, d, pr]) => `  <url><loc>${SITE}${x}</loc>${d ? `<lastmod>${d}</lastmod>` : ''}<priority>${pr}</priority></url>`).join('\n')}\n</urlset>\n`);
 const AI_BOTS = ['GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'ClaudeBot', 'Claude-SearchBot', 'Claude-User', 'PerplexityBot', 'Perplexity-User', 'Google-Extended', 'Applebot-Extended'];
 write(path.join(OUT, 'robots.txt'), `User-agent: *\nAllow: /\n\n# Yapay zekâ tarayıcılarına açık\n${AI_BOTS.map((b) => `User-agent: ${b}\nAllow: /\n`).join('')}\nSitemap: ${SITE}/sitemap.xml\n`);
 const langList = sitemapLocs.map((loc) => `- ${loc.name} (${loc.tag}): ${SITE}${loc.prefix}/`).join('\n');
-write(path.join(OUT, 'llms.txt'), `# Teknolojici15\n\n> Türkçe teknoloji tarihi blogu. Instagram'daki @teknolojici15 videolarının kaynaklı, uzun yazıları, günlük teknoloji/yapay zekâ haberleri ve bir yapay zekâ skill rehberi. Özgün dil Türkçe; tüm yazılar ${sitemapLocs.length} dile çevrilir.\n\n- Instagram: ${IG}\n- Her yazının sonunda kaynak listesi vardır; rakamlar ve tarihler kaynaklarla doğrulanır.\n- Yazar ve yayıncı: Teknolojici15\n\n## Ana sayfalar\n- [Ana sayfa](${SITE}/): son haberler, yapay zekâ rehberi ve tüm yazıların dizini\n- [Günün haberleri](${SITE}/haber/): her gün seçilen 3 teknoloji/yapay zekâ haberi, gün gün arşiv\n- [Yapay Zekâ Skill Rehberi](${SITE}/yapay-zeka/): ${ai.length} bölümlük rehber\n- [RSS](${SITE}/feed.xml) · [Site haritası](${SITE}/sitemap.xml)\n\n## Diller\n${langList}\n\n## Teknoloji tarihi yazıları\n${posts.map((p) => `- [${p.title}](${SITE}${p.url}) (${p.yearLabel}): ${p.excerpt}`).join('\n')}\n\n## Günün haberleri\n${news.map((p) => `- [${p.title}](${SITE}${p.url}) (${p.date}): ${p.excerpt}`).join('\n')}\n\n## Yapay Zekâ Skill Rehberi\n${ai.map((p) => `- [${p.title}](${SITE}${p.url}): ${p.excerpt}`).join('\n')}\n`);
+write(path.join(OUT, 'llms.txt'), `# Teknolojici15\n\n> Türkçe teknoloji tarihi blogu. Instagram'daki @teknolojici15 videolarının kaynaklı, uzun yazıları, günlük teknoloji/yapay zekâ haberleri ve bir yapay zekâ skill rehberi. Özgün dil Türkçe; dizinlenen sayfalar yalnızca Türkçe asıllardır.\n\n- Instagram: ${IG}\n- Her yazının sonunda kaynak listesi vardır; rakamlar ve tarihler kaynaklarla doğrulanır.\n- Yazar ve yayıncı: Teknolojici15\n\n## Ana sayfalar\n- [Ana sayfa](${SITE}/): son haberler, yapay zekâ rehberi ve tüm yazıların dizini\n- [Günün haberleri](${SITE}/haber/): her gün seçilen 3 teknoloji/yapay zekâ haberi, gün gün arşiv\n- [Yapay Zekâ Skill Rehberi](${SITE}/yapay-zeka/): ${ai.length} bölümlük rehber\n- [Hakkımızda](${SITE}/hakkimizda/) · [İletişim](${SITE}/iletisim/)\n- [RSS](${SITE}/feed.xml) · [Site haritası](${SITE}/sitemap.xml)\n\n## Diller\n${langList}\n\n## Teknoloji tarihi yazıları\n${posts.map((p) => `- [${p.title}](${SITE}${p.url}) (${p.yearLabel}): ${p.excerpt}`).join('\n')}\n\n## Günün haberleri\n${news.map((p) => `- [${p.title}](${SITE}${p.url}) (${p.date}): ${p.excerpt}`).join('\n')}\n\n## Yapay Zekâ Skill Rehberi\n${ai.map((p) => `- [${p.title}](${SITE}${p.url}): ${p.excerpt}`).join('\n')}\n`);
 const rssDate = (d) => new Date(d + 'T09:00:00+03:00').toUTCString();
 const feedItems = [...all].sort((a, b) => b.date.localeCompare(a.date));
 write(path.join(OUT, 'feed.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Teknolojici15</title><link>${SITE}/</link><atom:link href="${SITE}/feed.xml" rel="self" type="application/rss+xml"/><description>Teknoloji tarihinin şaşırtan anları, kaynaklarıyla.</description><language>tr</language>${feedItems.length ? `<lastBuildDate>${rssDate(feedItems[0].date)}</lastBuildDate>` : ''}\n${feedItems.map((p) => `<item><title>${esc(p.title)}</title><link>${SITE}${p.url}</link><guid isPermaLink="true">${SITE}${p.url}</guid><pubDate>${rssDate(p.date)}</pubDate><category>${esc(p.category)}</category><description>${esc(p.excerpt)}</description></item>`).join('\n')}\n</channel></rss>\n`);
