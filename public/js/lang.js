@@ -9,10 +9,11 @@
     var ref = document.referrer, internal = false;
     try { internal = !!ref && new URL(ref).host === location.host; } catch (e) {}
     if (internal) return; // moving around inside the site: keep the language the visitor is reading
-    var map = {}, links = document.querySelectorAll('link[rel="alternate"][hreflang]');
-    for (var i = 0; i < links.length; i++) {
-      var h = links[i].getAttribute('hreflang').toLowerCase();
-      if (h !== 'x-default') map[h.split('-')[0]] = links[i].href;
+    var map = {}, meta = document.querySelector('meta[name="t15:langs"]');
+    var pairs = meta ? (meta.getAttribute('content') || '').split(/\s+/) : [];
+    for (var i = 0; i < pairs.length; i++) {
+      var k = pairs[i].indexOf('=');
+      if (k > 0) map[pairs[i].slice(0, k).split('-')[0]] = location.origin + pairs[i].slice(k + 1);
     }
     var cur = (document.documentElement.lang || '').toLowerCase().split('-')[0];
     var want = null;
