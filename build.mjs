@@ -684,11 +684,13 @@ AddDefaultCharset UTF-8
 <IfModule mod_rewrite.c>
   RewriteEngine On
   RewriteBase /
+  # certificate validation (AutoSSL/Let's Encrypt) must stay reachable over plain http
+  RewriteRule ^\\.well-known/ - [L]
   # force https
   RewriteCond %{HTTPS} !=on
   RewriteCond %{HTTP:X-Forwarded-Proto} !=https
   RewriteRule ^(.*)$ https://${host}/$1 [R=301,L]
-  # www -> apex (one canonical origin, same as the Vercel setup)
+  # www and any other host -> apex (one canonical origin, same as the Vercel setup)
   RewriteCond %{HTTP_HOST} !^${host.replace(/\./g, '\\.')}$ [NC]
   RewriteRule ^(.*)$ https://${host}/$1 [R=301,L]
 ${retired ? `  # locales the site no longer builds -> English
