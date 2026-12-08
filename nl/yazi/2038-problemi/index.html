@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="nl-NL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Het jaar-2038-probleem: waarom keren sommige computers terug naar 1901?</title>
+<meta name="description" content="De 32-bits Unix-tijd loopt op 19 januari 2038 om 03:14:07 UTC vol en oude systemen kunnen denken dat het 13 december 1901 is. Wat is het 2038-probleem en hoe…">
+<link rel="canonical" href="https://teknolojici15.com/nl/yazi/2038-problemi/">
+<meta name="theme-color" content="#0D0B20">
+<meta name="robots" content="noindex, follow">
+<meta name="t15:langs" content="tr=/yazi/2038-problemi/ en=/en/yazi/2038-problemi/ de=/de/yazi/2038-problemi/ fr=/fr/yazi/2038-problemi/ it=/it/yazi/2038-problemi/ nl=/nl/yazi/2038-problemi/ sv=/sv/yazi/2038-problemi/ ar=/ar/yazi/2038-problemi/ ja=/ja/yazi/2038-problemi/"><script src="/js/lang.js?v=fcd26c2a"></script>
+<meta property="og:type" content="article"><meta property="og:site_name" content="Teknolojici15"><meta property="og:locale" content="nl_NL">
+<meta property="og:title" content="Het jaar-2038-probleem: waarom keren sommige computers terug naar 1901?"><meta property="og:description" content="De 32-bits Unix-tijd loopt op 19 januari 2038 om 03:14:07 UTC vol en oude systemen kunnen denken dat het 13 december 1901 is. Wat is het 2038-probleem en hoe…"><meta property="og:url" content="https://teknolojici15.com/nl/yazi/2038-problemi/"><meta property="og:image" content="https://teknolojici15.com/img/kapak/nl/hook16-2038problemi.webp">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Het jaar-2038-probleem: waarom keren sommige computers terug naar 1901?"><meta name="twitter:description" content="De 32-bits Unix-tijd loopt op 19 januari 2038 om 03:14:07 UTC vol en oude systemen kunnen denken dat het 13 december 1901 is. Wat is het 2038-probleem en hoe…"><meta name="twitter:image" content="https://teknolojici15.com/img/kapak/nl/hook16-2038problemi.webp">
+<link rel="icon" type="image/png" href="/img/brand/icon-192.png"><link rel="apple-touch-icon" href="/img/brand/icon-192.png">
+<link rel="alternate" type="application/rss+xml" title="Teknolojici15" href="/feed.xml">
+<link rel="preload" href="/fonts/archivo-wdth.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/sc/scrollcraft.css?v=039fa57f"><link rel="stylesheet" href="/css/site.css?v=b4d731a6">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Het jaar-2038-probleem: waarom keren sommige computers terug naar 1901?","description":"De 32-bits Unix-tijd loopt op 19 januari 2038 om 03:14:07 UTC vol en oude systemen kunnen denken dat het 13 december 1901 is. Wat is het 2038-probleem en hoe wordt het opgelost?","datePublished":"2026-10-25","dateModified":"2026-10-25","inLanguage":"nl-NL","mainEntityOfPage":{"@type":"WebPage","@id":"https://teknolojici15.com/nl/yazi/2038-problemi/"},"isPartOf":{"@id":"https://teknolojici15.com/nl/#site"},"url":"https://teknolojici15.com/nl/yazi/2038-problemi/","image":"https://teknolojici15.com/img/kapak/nl/hook16-2038problemi.webp","author":{"@type":"Organization","@id":"https://teknolojici15.com/#org","name":"Teknolojici15","url":"https://teknolojici15.com/"},"publisher":{"@type":"Organization","@id":"https://teknolojici15.com/#org","name":"Teknolojici15","url":"https://teknolojici15.com/","logo":"https://teknolojici15.com/img/brand/icon-512.png","sameAs":["https://www.instagram.com/teknolojici15/"]},"articleSection":"Computers","citation":[{"@type":"CreativeWork","name":"Year 2038 problem (Wikipedia)","url":"https://en.wikipedia.org/wiki/Year_2038_problem"},{"@type":"CreativeWork","name":"Linux 5.6 Is The First Kernel For 32-Bit Systems Ready To Run Past Year 2038 (Phoronix)","url":"https://www.phoronix.com/news/Linux-5.6-32-bit-Past-Y2038"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startpagina","item":"https://teknolojici15.com/nl/"},{"@type":"ListItem","position":2,"name":"Artikelen","item":"https://teknolojici15.com/nl/#dizin"},{"@type":"ListItem","position":3,"name":"Het jaar-2038-probleem: waarom keren sommige computers terug naar 1901?","item":"https://teknolojici15.com/nl/yazi/2038-problemi/"}]}</script>
+<meta property="article:published_time" content="2026-10-25"><meta property="article:section" content="Computers">
+<meta name="t15:kind" content="post"><meta name="t15:slug" content="2038-problemi"><meta name="google-adsense-account" content="ca-pub-8049650415512136">
+<script src="/js/g.js?v=440e75b2"></script>
+</head>
+<body class="post">
+<a class="skip" href="#icerik">Naar de inhoud</a>
+<span data-sc-progress></span><div class="sc-grain" aria-hidden="true"></div><div class="scan" aria-hidden="true"></div>
+<header class="bar">
+  <a class="bar__mark notranslate" translate="no" href="/nl/" aria-label="Startpagina van Teknolojici15"><img src="/img/brand/mark.png" width="36" height="40" alt=""><span>TEKNOLOJİCİ<b>15</b></span></a>
+  <nav class="bar__nav" aria-label="Hoofdmenu">
+    <a href="/nl/#haberler">Nieuws</a>
+    <a class="bar__news" href="/nl/#yol">Weg naar 2026</a>
+    <a class="bar__ai" href="/nl/yapay-zeka/">AI</a>
+    <a href="/nl/#dizin" aria-current="page">Alle artikelen</a>
+    <a class="bar__ig" href="https://www.instagram.com/teknolojici15/" target="_blank" rel="noopener noreferrer">Instagram</a>
+    <details class="lang notranslate" translate="no">
+    <summary aria-label="Kies een taal (9)"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></svg><span>NL</span></summary>
+    <div class="lang__panel">
+      <p class="lang__k">TAAL · LANGUAGE · 9</p>
+      <ul class="lang__list"><li><a href="/yazi/2038-problemi/" lang="tr-TR" hreflang="tr-TR" data-l="tr">Türkçe <small>origineel</small></a></li><li><a href="/en/yazi/2038-problemi/" lang="en" hreflang="en" data-l="en">English</a></li><li><a href="/de/yazi/2038-problemi/" lang="de-DE" hreflang="de-DE" data-l="de">Deutsch</a></li><li><a href="/fr/yazi/2038-problemi/" lang="fr-FR" hreflang="fr-FR" data-l="fr">Français</a></li><li><a href="/it/yazi/2038-problemi/" lang="it-IT" hreflang="it-IT" data-l="it">Italiano</a></li><li><a href="/nl/yazi/2038-problemi/" lang="nl-NL" hreflang="nl-NL" data-l="nl" aria-current="true" class="is-current">Nederlands</a></li><li><a href="/sv/yazi/2038-problemi/" lang="sv-SE" hreflang="sv-SE" data-l="sv">Svenska</a></li><li><a href="/ar/yazi/2038-problemi/" lang="ar" hreflang="ar" data-l="ar">العربية</a></li><li><a href="/ja/yazi/2038-problemi/" lang="ja-JP" hreflang="ja-JP" data-l="ja">日本語</a></li></ul>
+      <p class="lang__note">Alle talen zijn binnen de site zelf vertaald. De originele tekst is Turks.</p>
+    </div>
+  </details>
+  </nav>
+</header>
+<main id="icerik" class="post__wrap">
+  
+  <nav class="crumbs" aria-label="Locatie"><a href="/nl/">Startpagina</a><span aria-hidden="true">/</span><a href="/nl/#dizin">Artikelen</a><span aria-hidden="true">/</span><span aria-current="page">Het jaar-2038-probleem: waarom keren sommige computers terug naar 1901?</span></nav>
+  <header class="post__head" data-sc-in data-sc-stagger="50">
+    <p class="label"><span>2038</span><span>Computers</span><span>03:14:07</span><span>4 min</span></p>
+    <h1 class="post__h">Het jaar-2038-probleem: waarom keren sommige computers terug naar 1901?</h1>
+    <p class="post__lede">De 32-bits Unix-tijd loopt op 19 januari 2038 om 03:14:07 UTC vol en oude systemen kunnen denken dat het 13 december 1901 is. Wat is het 2038-probleem en hoe wordt het opgelost?</p>
+    <p class="post__meta"><time datetime="2026-10-25">25 oktober 2026</time> · <a href="https://www.instagram.com/teknolojici15/" target="_blank" rel="noopener noreferrer">De video staat op Instagram</a></p>
+    <div class="sharetop" role="group" aria-label="Delen"><span class="sharetop__k">Delen</span><a class="sharetop__a share__a--wa" href="https://wa.me/?text=*Het%20jaar-2038-probleem%3A%20waarom%20keren%20sommige%20computers%20terug%20naar%201901%3F*%0A%0ADe%2032-bits%20Unix-tijd%20loopt%20op%2019%20januari%202038%20om%2003%3A14%3A07%20UTC%20vol%20en%20oude%20systemen%20kunnen%20denken%20dat%20het%2013%20december%201901%20is.%20Wat%20is%20het%202038-probleem%20en%20hoe%20wordt%20het%20opgelost%3F%0A%0Ahttps%3A%2F%2Fteknolojici15.com%2Fnl%2Fyazi%2F2038-problemi%2F" target="_blank" rel="noopener noreferrer nofollow">WhatsApp</a><a class="sharetop__a share__a--x" href="https://x.com/intent/post?url=https%3A%2F%2Fteknolojici15.com%2Fnl%2Fyazi%2F2038-problemi%2F&amp;text=Het%20jaar-2038-probleem%3A%20waarom%20keren%20sommige%20computers%20terug%20naar%201901%3F%0A%0A%23teknolojici15%20%23tech" target="_blank" rel="noopener noreferrer nofollow">X</a><a class="sharetop__a share__a--fb" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fteknolojici15.com%2Fnl%2Fyazi%2F2038-problemi%2F" target="_blank" rel="noopener noreferrer nofollow">Facebook</a><button type="button" class="sharetop__a share__copy" data-url="https://teknolojici15.com/nl/yazi/2038-problemi/" data-done="Gekopieerd!">Link kopiëren</button></div>
+  </header>
+  <div class="post__grid">
+    <aside class="post__side">
+      <div class="sleeve sleeve--img"><img src="/img/kapak/nl/hook16-2038problemi.webp" width="720" height="1280" alt="Het jaar-2038-probleem: waarom keren sommige computers terug naar 1901?: Videocover van @teknolojici15" fetchpriority="high" decoding="async"><span class="sleeve__spine" aria-hidden="true">2038</span></div><p class="bigfact"><span>03:14:07</span><small>19 januari 2038, UTC: de 32-bits grens</small></p>
+    </aside>
+    <article class="prose">
+      <p>Rond de eeuwwisseling had de hele wereld het over een computerfout die &quot;Y2K&quot; heette. Nu is er weer een datum om in de gaten te houden: 19 januari 2038. Op die dag, een seconde na 03:14:07 (UTC), kunnen sommige oude computers de kalender ineens terugzetten naar 1901. Dat is geen sciencefictionscenario, maar een simpel rekenprobleem.</p>
+<h2>Hoe tellen computers de tijd?</h2>
+<p>Unix en veel systemen die ervan afstammen houden de tijd niet bij als klok of kalender, maar als één enkel getal. Dat getal is het aantal seconden dat is verstreken sinds middernacht op 1 januari 1970 (UTC). Dat heet &quot;Unix-tijd&quot;.</p>
+<p>Het probleem is dat dit getal in veel oude systemen wordt opgeslagen als een 32-bits geheel getal met teken. De grootste waarde die zo&#39;n getal kan hebben is 2.147.483.647, oftewel 2 tot de macht 31 min 1. Dat aantal seconden komt overeen met ongeveer 68 jaar. &quot;Met teken&quot; betekent dat één bit is gereserveerd om aan te geven of het getal positief of negatief is. Daarom worden niet alle 32 bits gebruikt voor de grootte, maar slechts 31.</p>
+<p>Als je 68 jaar bij 1970 optelt, kom je uit op 2038. De berekening wijst precies 19 januari 2038, 03:14:07 UTC aan.</p>
+<h2>Wat gebeurt er een seconde later?</h2>
+<p>Een seconde nadat de teller de maximale waarde heeft bereikt, loopt hij over. Denk aan de oude mechanische kilometertellers in auto&#39;s: na 999.999 springen ze terug naar 000.000. Hier gebeurt iets vergelijkbaars, maar omdat het getal een teken heeft, springt de waarde naar een heel groot negatief getal.</p>
+<p>Een getroffen systeem leest dat negatieve getal als seconden die vanaf 1970 terugtellen. Het resultaat: de datum verschijnt als 13 december 1901, 20:45:52 (UTC). Een computer die ineens 136 jaar terug is gegaan; certificaten, timers, logboeken en datumvergelijkingen kunnen dan fout gaan werken.</p>
+<aside class="note-box" role="note"><span class="note-box__tag" aria-hidden="true">NOOT</span><p><strong class="note-box__h">Wist je dat?</strong> Dit probleem is bij sommige software zelfs al opgedoken zonder op 2038 te wachten. Volgens Wikipedia crashte in 2006 de software AOLserver doordat een time-outwaarde een miljard seconden vooruit was gezet en zo de grens van 2038 overschreed. Elk programma dat een &quot;datum in de toekomst&quot; berekent, kan de grens dus nu al raken. Een vergelijkbare 32-bits grens zorgde in 2022 ook voor problemen bij Microsoft Exchange: het versienummer van een update werd gelezen als tijdstempel en overschreed de grens, waarna de functies voor het scannen op malware stopten.</p>
+</aside><h2>Wie loopt er risico?</h2>
+<p>De grote meerderheid van de moderne telefoons en computers die je dagelijks gebruikt, werkt tegenwoordig met 64-bits tijdwaarden. Het echte risico zit in systemen die jarenlang zonder updates draaien. Wikipedia noemt vooral oude (legacy) systemen en embedded systemen: industriële besturingsapparaten, sommige netwerkapparaten en voertuigsystemen, machines die één keer worden geïnstalleerd en dan worden vergeten.</p>
+<p>Omdat zulke apparaten niet vaak worden bijgewerkt, kan er in 2038 nog steeds een onderdeel in zitten dat 32-bits tijd telt.</p>
+<div class="tbl-wrap"><table>
+<thead>
+<tr>
+<th>32-bits tijd met teken</th>
+<th>64-bits tijd met teken</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Grootste waarde 2.147.483.647</td>
+<td>Een veel groter bereik</td>
+</tr>
+<tr>
+<td>Grens: 19 januari 2038</td>
+<td>Grens: over ongeveer 292 miljard jaar</td>
+</tr>
+<tr>
+<td>Oude en embedded systemen</td>
+<td>Moderne besturingssystemen</td>
+</tr>
+</tbody></table>
+</div><h2>De oplossing: een grotere teller</h2>
+<p>De moeilijkheid is hier minder technisch dan praktisch. Als je de grootte van het getal voor de tijd verandert, kan dat elk programma, elk bestandsformaat en elk databaseveld raken dat dat getal gebruikt. Eén regel aanpassen is makkelijk; alle software in een apparaat vinden en bijwerken kan jaren duren.</p>
+<p>De oplossing is als idee eenvoudig: de tijd bijhouden met een 64-bits getal met teken. Volgens Wikipedia schuift dat het moment van overloop op naar ongeveer 292 miljard jaar in de toekomst. Dus ver voorbij de huidige leeftijd van het heelal.</p>
+<p>Deze overgang loopt al jaren. Volgens het bericht van Phoronix van januari 2020 werd Linux 5.6 voorbereid als de eerste grote kernelversie die de basis kon vormen om 32-bits systemen na 2038 te laten werken. Wikipedia meldt dat Linux 5.6, uitgebracht in 2020, ondersteuning voor 64-bits tijd toevoegde aan 32-bits architecturen. Om dit te laten werken, moeten ook de toepassingen opnieuw worden gecompileerd met 64-bits tijd.</p>
+<p>Een andere voorgestelde oplossing is het getal zonder teken (unsigned) te maken. Maar dat schuift de grens slechts op naar 2106 en breekt het gebruik van data van vóór 1970. Daarom wordt de overstap naar 64 bits gezien als de echte weg.</p>
+<p>Y2K liep niet uit op een grote ramp omdat mensen er van tevoren aan hebben gewerkt; denk jij dat dezelfde stille heldhaftigheid zich in de jaren tot 2038 zal herhalen?</p>
+
+      <section class="sources" aria-labelledby="kaynak-h"><h2 id="kaynak-h">Bronnen</h2><ol><li><a href="https://en.wikipedia.org/wiki/Year_2038_problem" target="_blank" rel="noopener noreferrer">Year 2038 problem (Wikipedia)</a></li><li><a href="https://www.phoronix.com/news/Linux-5.6-32-bit-Past-Y2038" target="_blank" rel="noopener noreferrer">Linux 5.6 Is The First Kernel For 32-Bit Systems Ready To Run Past Year 2038 (Phoronix)</a></li></ol></section>
+      <section class="share" aria-labelledby="share-h"><p class="share__eyebrow">Delen</p><h2 id="share-h" class="share__h">Wie moet dit weten?</h2><p class="share__sub">Stuur het naar een vriend, je familie of je groepsapp. Eén tik is genoeg.</p><ul class="share__list"><li hidden class="share__nat share__nat--main"><button type="button" class="share__a share__a--main" data-url="https://teknolojici15.com/nl/yazi/2038-problemi/" data-title="Het jaar-2038-probleem: waarom keren sommige computers terug naar 1901?" data-text="De 32-bits Unix-tijd loopt op 19 januari 2038 om 03:14:07 UTC vol en oude systemen kunnen denken dat het 13 december 1901 is. Wat is het 2038-probleem en hoe wordt het opgelost?"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Nu delen</span></button></li><li><a class="share__a share__a--wa" href="https://wa.me/?text=*Het%20jaar-2038-probleem%3A%20waarom%20keren%20sommige%20computers%20terug%20naar%201901%3F*%0A%0ADe%2032-bits%20Unix-tijd%20loopt%20op%2019%20januari%202038%20om%2003%3A14%3A07%20UTC%20vol%20en%20oude%20systemen%20kunnen%20denken%20dat%20het%2013%20december%201901%20is.%20Wat%20is%20het%202038-probleem%20en%20hoe%20wordt%20het%20opgelost%3F%0A%0Ahttps%3A%2F%2Fteknolojici15.com%2Fnl%2Fyazi%2F2038-problemi%2F" target="_blank" rel="noopener noreferrer nofollow"><span>WhatsApp</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8M9 8h7v7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li><li><button type="button" class="share__a share__a--ig share__ig" data-img="/img/kapak/nl/hook16-2038problemi.webp" data-file="2038-problemi" data-caption="Het jaar-2038-probleem: waarom keren sommige computers terug naar 1901?
+
+De 32-bits Unix-tijd loopt op 19 januari 2038 om 03:14:07 UTC vol en oude systemen kunnen denken dat het 13 december 1901 is. Wat is het 2038-probleem en hoe wordt het opgelost?
+
+Volledig bericht: https://teknolojici15.com/nl/yazi/2038-problemi/
+
+#teknolojici15 #tech #technieuws" aria-haspopup="dialog"><span>Instagram</span></button></li><li><a class="share__a share__a--x" href="https://x.com/intent/post?url=https%3A%2F%2Fteknolojici15.com%2Fnl%2Fyazi%2F2038-problemi%2F&amp;text=Het%20jaar-2038-probleem%3A%20waarom%20keren%20sommige%20computers%20terug%20naar%201901%3F%0A%0A%23teknolojici15%20%23tech" target="_blank" rel="noopener noreferrer nofollow"><span>X</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8M9 8h7v7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li><li><a class="share__a share__a--fb" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fteknolojici15.com%2Fnl%2Fyazi%2F2038-problemi%2F" target="_blank" rel="noopener noreferrer nofollow"><span>Facebook</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8M9 8h7v7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li><li><a class="share__a share__a--li" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fteknolojici15.com%2Fnl%2Fyazi%2F2038-problemi%2F" target="_blank" rel="noopener noreferrer nofollow"><span>LinkedIn</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8M9 8h7v7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li><li><a class="share__a share__a--tg" href="https://t.me/share/url?url=https%3A%2F%2Fteknolojici15.com%2Fnl%2Fyazi%2F2038-problemi%2F&amp;text=**Het%20jaar-2038-probleem%3A%20waarom%20keren%20sommige%20computers%20terug%20naar%201901%3F**%0A%0ADe%2032-bits%20Unix-tijd%20loopt%20op%2019%20januari%202038%20om%2003%3A14%3A07%20UTC%20vol%20en%20oude%20systemen%20kunnen%20denken%20dat%20het%2013%20december%201901%20is.%20Wat%20is%20het%202038-probleem%20en%20hoe%20wordt%20het%20opgelost%3F" target="_blank" rel="noopener noreferrer nofollow"><span>Telegram</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8M9 8h7v7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li><li><a class="share__a share__a--mail" href="mailto:?subject=Het%20jaar-2038-probleem%3A%20waarom%20keren%20sommige%20computers%20terug%20naar%201901%3F&amp;body=De%2032-bits%20Unix-tijd%20loopt%20op%2019%20januari%202038%20om%2003%3A14%3A07%20UTC%20vol%20en%20oude%20systemen%20kunnen%20denken%20dat%20het%2013%20december%201901%20is.%20Wat%20is%20het%202038-probleem%20en%20hoe%20wordt%20het%20opgelost%3F%0A%0Ahttps%3A%2F%2Fteknolojici15.com%2Fnl%2Fyazi%2F2038-problemi%2F" rel="noopener noreferrer nofollow"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg><span>E-mail</span></a></li><li><button type="button" class="share__a share__copy" data-url="https://teknolojici15.com/nl/yazi/2038-problemi/" data-done="Gekopieerd!"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1.2 1.2M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><span>Link kopiëren</span></button></li></ul><dialog class="igkit" aria-labelledby="igkit-h"><div class="igkit__in">
+    <figure class="igkit__post"><figcaption class="igkit__user"><img src="/img/brand/icon-192.png" width="32" height="32" alt=""><b>teknolojici15</b></figcaption><img class="igkit__img" src="/img/kapak/nl/hook16-2038problemi.webp" width="720" height="1280" alt="Het jaar-2038-probleem: waarom keren sommige computers terug naar 1901?" loading="lazy"></figure>
+    <div class="igkit__side"><h2 id="igkit-h">Delen op Instagram</h2><ol class="igkit__steps"><li>Download de coverafbeelding (9:16, geschikt voor Stories en Reels).</li><li>Kopieer het bijschrift.</li><li>Maak in Instagram een nieuwe Story of post, kies de afbeelding en plak het bijschrift.</li></ol>
+      <label class="igkit__lab" for="igkit-cap">Bijschrift</label><textarea id="igkit-cap" class="igkit__cap" rows="11" readonly>Het jaar-2038-probleem: waarom keren sommige computers terug naar 1901?
+
+De 32-bits Unix-tijd loopt op 19 januari 2038 om 03:14:07 UTC vol en oude systemen kunnen denken dat het 13 december 1901 is. Wat is het 2038-probleem en hoe wordt het opgelost?
+
+Volledig bericht: https://teknolojici15.com/nl/yazi/2038-problemi/
+
+#teknolojici15 #tech #technieuws</textarea>
+      <div class="igkit__btns"><button type="button" class="share__a igkit__dl">Afbeelding downloaden</button><button type="button" class="share__a igkit__copy" data-done="Gekopieerd!">Bijschrift kopiëren</button><a class="share__a igkit__open" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer nofollow">Instagram openen</a></div>
+      <button type="button" class="igkit__x" aria-label="Sluiten">×</button></div></div></dialog></section>
+    </article>
+  </div>
+  
+  <nav class="pager" aria-label="Door de tijdlijn bladeren">
+    <a class="pager__a" href="/nl/yazi/whatsapp-brian-acton-facebook-reddi/" rel="prev"><small>⏪ 2009-2014</small><span>De man die Facebook niet aannam: WhatsApp en 19 miljard dollar</span></a>
+    <span></span>
+  </nav>
+  <section class="more" aria-labelledby="more-h">
+    <h2 id="more-h" class="more__h">Uit dezelfde kast</h2>
+    <ul class="more__list"><li><a href="/nl/yazi/eniac-30-ton/"><p class="label"><span>1946</span><span>Computers</span><span>30 TON</span><span>4 min</span></p><span>ENIAC: een computer van 30 ton die een hele kamer vulde</span></a></li><li><a href="/nl/yazi/ilk-bilgisayar-bocegi-1947/"><p class="label"><span>1947</span><span>Computers</span><span>4 min</span></p><span>De eerste echte bug in een computer: de mot van 1947</span></a></li><li><a href="/nl/yazi/ilk-hard-disk-ibm-350-ramac-1956/"><p class="label"><span>1956</span><span>Computers</span><span>3,75 MB</span><span>4 min</span></p><span>De eerste harde schijf woog een ton: de IBM 350 RAMAC (1956)</span></a></li></ul>
+  </section>
+</main>
+<footer class="foot">
+  <p class="foot__mark notranslate" translate="no"><img src="/img/brand/mark.png" width="36" height="40" alt=""><span>TEKNOLOJİCİ<b>15</b></span></p>
+  <p>De momenten uit de techgeschiedenis waarop je denkt: dat wist ik niet. Elk artikel met bronnen.</p>
+  <p class="foot__links"><a href="/nl/">Startpagina</a><a href="/nl/haber/">Nieuws van de dag</a><a href="/nl/yapay-zeka/">Gids voor AI-skills</a><a href="/nl/#dizin">Alle artikelen</a><a href="/feed.xml">RSS</a><a href="https://www.instagram.com/teknolojici15/" target="_blank" rel="noopener noreferrer">@teknolojici15</a><a href="/hakkimizda/">Hakkımızda</a><a href="/iletisim/">İletişim</a><a href="/nl/gizlilik/">Privacy</a><a href="#" data-cookie-settings hidden>Cookie-instellingen</a></p>
+</footer>
+<div class="deck" data-mode="page" role="region" aria-label="Bandenteller">
+  <span class="deck__reels" aria-hidden="true"><i></i><i></i></span>
+  <span class="deck__led"><small>JAAR</small><output class="deck__year" aria-live="polite">2038</output></span>
+  <span class="deck__title" aria-hidden="true"><span>Het jaar-2038-probleem: waarom keren sommige computers terug naar 1901?</span></span>
+  <span class="deck__btns"><a class="deck__btn" href="/nl/yazi/whatsapp-brian-acton-facebook-reddi/" data-deck="prev" aria-label="Vorige band: De man die Facebook niet aannam: WhatsApp en 19 miljard dollar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 6 3 12l8 6zM21 6l-8 6 8 6z"/></svg></a><button class="deck__btn" type="button" data-deck="next" aria-label="Volgende band" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m13 6 8 6-8 6zM3 6l8 6-8 6z"/></svg></button></span>
+</div>
+<script src="/sc/scrollcraft.js?v=f7d603e8" defer></script><script src="/js/site.js?v=e9f22677" defer></script>
+</body></html>

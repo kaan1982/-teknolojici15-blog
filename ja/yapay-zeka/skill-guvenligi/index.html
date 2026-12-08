@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="ja-JP">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>スキルのセキュリティ: 導入前に読むべきすべて · Teknolojici15</title>
+<meta name="description" content="スキルはコードを実行でき、外部から指示を取り込むこともあります。信頼できる提供元、SKILL.mdとスクリプトの確認、最小権限、秘密鍵の扱いのガイドです。">
+<link rel="canonical" href="https://teknolojici15.com/ja/yapay-zeka/skill-guvenligi/">
+<meta name="theme-color" content="#0D0B20">
+<meta name="robots" content="noindex, follow">
+<meta name="t15:langs" content="tr=/yapay-zeka/skill-guvenligi/ en=/en/yapay-zeka/skill-guvenligi/ de=/de/yapay-zeka/skill-guvenligi/ fr=/fr/yapay-zeka/skill-guvenligi/ it=/it/yapay-zeka/skill-guvenligi/ nl=/nl/yapay-zeka/skill-guvenligi/ sv=/sv/yapay-zeka/skill-guvenligi/ ar=/ar/yapay-zeka/skill-guvenligi/ ja=/ja/yapay-zeka/skill-guvenligi/"><script src="/js/lang.js?v=fcd26c2a"></script>
+<meta property="og:type" content="article"><meta property="og:site_name" content="Teknolojici15"><meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="スキルのセキュリティ: 導入前に読むべきすべて · Teknolojici15"><meta property="og:description" content="スキルはコードを実行でき、外部から指示を取り込むこともあります。信頼できる提供元、SKILL.mdとスクリプトの確認、最小権限、秘密鍵の扱いのガイドです。"><meta property="og:url" content="https://teknolojici15.com/ja/yapay-zeka/skill-guvenligi/"><meta property="og:image" content="https://teknolojici15.com/img/kapak/ja/gen-skill-guvenligi.webp">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="スキルのセキュリティ: 導入前に読むべきすべて · Teknolojici15"><meta name="twitter:description" content="スキルはコードを実行でき、外部から指示を取り込むこともあります。信頼できる提供元、SKILL.mdとスクリプトの確認、最小権限、秘密鍵の扱いのガイドです。"><meta name="twitter:image" content="https://teknolojici15.com/img/kapak/ja/gen-skill-guvenligi.webp">
+<link rel="icon" type="image/png" href="/img/brand/icon-192.png"><link rel="apple-touch-icon" href="/img/brand/icon-192.png">
+<link rel="alternate" type="application/rss+xml" title="Teknolojici15" href="/feed.xml">
+<link rel="preload" href="/fonts/archivo-wdth.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/sc/scrollcraft.css?v=039fa57f"><link rel="stylesheet" href="/css/site.css?v=b4d731a6">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"スキルのセキュリティ: 導入前に読むべきすべて","description":"スキルはコードを実行でき、外部から指示を取り込むこともあります。信頼できる提供元、SKILL.mdとスクリプトの確認、最小権限、秘密鍵の扱いのガイドです。","datePublished":"2026-10-30","dateModified":"2026-10-30","inLanguage":"ja-JP","mainEntityOfPage":{"@type":"WebPage","@id":"https://teknolojici15.com/ja/yapay-zeka/skill-guvenligi/"},"isPartOf":{"@id":"https://teknolojici15.com/ja/#site"},"url":"https://teknolojici15.com/ja/yapay-zeka/skill-guvenligi/","image":"https://teknolojici15.com/img/kapak/ja/gen-skill-guvenligi.webp","author":{"@type":"Organization","@id":"https://teknolojici15.com/#org","name":"Teknolojici15","url":"https://teknolojici15.com/"},"publisher":{"@type":"Organization","@id":"https://teknolojici15.com/#org","name":"Teknolojici15","url":"https://teknolojici15.com/","logo":"https://teknolojici15.com/img/brand/icon-512.png","sameAs":["https://www.instagram.com/teknolojici15/"]},"articleSection":"AI","citation":[{"@type":"CreativeWork","name":"Agent Skills: Overview, Security considerations (Claude Platform Docs)","url":"https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview"},{"@type":"CreativeWork","name":"Equipping agents for the real world with Agent Skills (Anthropic Engineering)","url":"https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills"},{"@type":"CreativeWork","name":"ToxicSkills: Malicious AI agent skills (Snyk)","url":"https://snyk.io/blog/toxicskills-malicious-ai-agent-skills-clawhub"},{"@type":"CreativeWork","name":"Extend Claude with skills (Claude Code Docs)","url":"https://code.claude.com/docs/en/skills"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://teknolojici15.com/ja/"},{"@type":"ListItem","position":2,"name":"AI","item":"https://teknolojici15.com/ja/yapay-zeka/"},{"@type":"ListItem","position":3,"name":"スキルのセキュリティ: 導入前に読むべきすべて","item":"https://teknolojici15.com/ja/yapay-zeka/skill-guvenligi/"}]}</script>
+<meta property="article:published_time" content="2026-10-30"><meta property="article:section" content="AI">
+<meta name="t15:kind" content="ai"><meta name="t15:slug" content="skill-guvenligi"><meta name="google-adsense-account" content="ca-pub-8049650415512136">
+<script src="/js/g.js?v=440e75b2"></script>
+</head>
+<body class="post post--manual">
+<a class="skip" href="#icerik">本文へスキップ</a>
+<span data-sc-progress></span><div class="sc-grain" aria-hidden="true"></div><div class="scan" aria-hidden="true"></div>
+<header class="bar">
+  <a class="bar__mark notranslate" translate="no" href="/ja/" aria-label="Teknolojici15 ホーム"><img src="/img/brand/mark.png" width="36" height="40" alt=""><span>TEKNOLOJİCİ<b>15</b></span></a>
+  <nav class="bar__nav" aria-label="メインメニュー">
+    <a href="/ja/#haberler">ニュース</a>
+    <a class="bar__news" href="/ja/#yol">2026年への道</a>
+    <a class="bar__ai" href="/ja/yapay-zeka/" aria-current="page">AI</a>
+    <a href="/ja/#dizin">全記事</a>
+    <a class="bar__ig" href="https://www.instagram.com/teknolojici15/" target="_blank" rel="noopener noreferrer">Instagram</a>
+    <details class="lang notranslate" translate="no">
+    <summary aria-label="言語を選択 (9)"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></svg><span>JA</span></summary>
+    <div class="lang__panel">
+      <p class="lang__k">言語 · LANGUAGE · 9</p>
+      <ul class="lang__list"><li><a href="/yapay-zeka/skill-guvenligi/" lang="tr-TR" hreflang="tr-TR" data-l="tr">Türkçe <small>原文</small></a></li><li><a href="/en/yapay-zeka/skill-guvenligi/" lang="en" hreflang="en" data-l="en">English</a></li><li><a href="/de/yapay-zeka/skill-guvenligi/" lang="de-DE" hreflang="de-DE" data-l="de">Deutsch</a></li><li><a href="/fr/yapay-zeka/skill-guvenligi/" lang="fr-FR" hreflang="fr-FR" data-l="fr">Français</a></li><li><a href="/it/yapay-zeka/skill-guvenligi/" lang="it-IT" hreflang="it-IT" data-l="it">Italiano</a></li><li><a href="/nl/yapay-zeka/skill-guvenligi/" lang="nl-NL" hreflang="nl-NL" data-l="nl">Nederlands</a></li><li><a href="/sv/yapay-zeka/skill-guvenligi/" lang="sv-SE" hreflang="sv-SE" data-l="sv">Svenska</a></li><li><a href="/ar/yapay-zeka/skill-guvenligi/" lang="ar" hreflang="ar" data-l="ar">العربية</a></li><li><a href="/ja/yapay-zeka/skill-guvenligi/" lang="ja-JP" hreflang="ja-JP" data-l="ja" aria-current="true" class="is-current">日本語</a></li></ul>
+      <p class="lang__note">すべての言語はサイト内で翻訳されています。原文はトルコ語です。</p>
+    </div>
+  </details>
+  </nav>
+</header>
+<main id="icerik" class="post__wrap">
+  
+  <nav class="crumbs" aria-label="現在位置"><a href="/ja/">ホーム</a><span aria-hidden="true">/</span><a href="/ja/yapay-zeka/">AI</a><span aria-hidden="true">/</span><span aria-current="page">スキルのセキュリティ: 導入前に読むべきすべて</span></nav>
+  <header class="post__head" data-sc-in data-sc-stagger="50">
+    <p class="label"><span>2026</span><span>AI</span><span>13.4%</span><span>5 分</span></p>
+    <h1 class="post__h">スキルのセキュリティ: 導入前に読むべきすべて</h1>
+    <p class="post__lede">スキルはコードを実行でき、外部から指示を取り込むこともあります。信頼できる提供元、SKILL.mdとスクリプトの確認、最小権限、秘密鍵の扱いのガイドです。</p>
+    <p class="post__meta"><time datetime="2026-10-30">2026年10月30日</time></p>
+    <div class="sharetop" role="group" aria-label="シェア"><span class="sharetop__k">シェア</span><a class="sharetop__a share__a--x" href="https://x.com/intent/post?url=https%3A%2F%2Fteknolojici15.com%2Fja%2Fyapay-zeka%2Fskill-guvenligi%2F&amp;text=%E3%82%B9%E3%82%AD%E3%83%AB%E3%81%AE%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%3A%20%E5%B0%8E%E5%85%A5%E5%89%8D%E3%81%AB%E8%AA%AD%E3%82%80%E3%81%B9%E3%81%8D%E3%81%99%E3%81%B9%E3%81%A6%0A%0A%23teknolojici15%20%23AI" target="_blank" rel="noopener noreferrer nofollow">X</a><a class="sharetop__a share__a--line" href="https://social-plugins.line.me/lineit/share?url=https%3A%2F%2Fteknolojici15.com%2Fja%2Fyapay-zeka%2Fskill-guvenligi%2F" target="_blank" rel="noopener noreferrer nofollow">LINE</a><a class="sharetop__a share__a--fb" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fteknolojici15.com%2Fja%2Fyapay-zeka%2Fskill-guvenligi%2F" target="_blank" rel="noopener noreferrer nofollow">Facebook</a><button type="button" class="sharetop__a share__copy" data-url="https://teknolojici15.com/ja/yapay-zeka/skill-guvenligi/" data-done="コピーしました！">リンクをコピー</button></div>
+  </header>
+  <div class="post__grid">
+    <aside class="post__side">
+      <div class="sleeve sleeve--img"><img src="/img/kapak/ja/gen-skill-guvenligi.webp" width="720" height="1280" alt="スキルのセキュリティ: 導入前に読むべきすべて: @teknolojici15 動画カバー" fetchpriority="high" decoding="async"><span class="sleeve__spine" aria-hidden="true">2026</span></div><div class="spec"><span class="spec__k">章</span><span class="spec__v">07</span><span class="spec__k">キー</span><span class="spec__v spec__v--sm">13.4%</span></div>
+    </aside>
+    <article class="prose">
+      <p>スキルをこれほど強力にしているものは、同時にスキルを危険にしているものでもあります。スキルはテキストだけでなく、実行可能なコードも運べるのです。エージェントがそのスキルを読み込むと、中の指示を自分の指示として従い、スクリプトを実行できます。だからClaudeのドキュメントの勧めは、1文でまとめられます。スキルの導入は、ソフトウェアのインストールと同じだと考えましょう。</p>
+<h2>公式資料は何と言っている?</h2>
+<p>Claudeのドキュメントのセキュリティの章は、かなり率直です。スキルは信頼できる提供元、つまり自分で書いたものかAnthropicから入手したものだけを使うよう勧めています。出所のわからないスキルをどうしても使う場合は「細心の注意」を払い、使う前に隅々まで監査するよう求めています。</p>
+<p>Anthropicのエンジニアリング記事も同じ方針です。信頼度の低い提供元のスキルでは、同梱ファイル、特にコードの依存関係とスクリプトを調べ、外部ネットワークへの接続を指示する内容も確認するよう勧めています。ドキュメントは、あるリスクを特に強調しています。外部アドレスからデータを取得するスキルは危険です。取得した内容に悪意のある指示が含まれている可能性があるからです。</p>
+<h2>現場では何が起きている?</h2>
+<p>これらの警告は理論上の話ではありません。セキュリティ企業のSnykは、2026年2月5日に公開した「ToxicSkills」調査で、ClawHubとskills.sh由来の3,984個のスキルをスキャンしました。結果は次のとおりです。</p>
+<div class="tbl-wrap"><table>
+<thead>
+<tr>
+<th>発見</th>
+<th>数</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>スキャンしたスキル</td>
+<td>3,984</td>
+</tr>
+<tr>
+<td>少なくとも1つのセキュリティ問題があるもの</td>
+<td>1,467(36.82%)</td>
+</tr>
+<tr>
+<td>少なくとも1つの重大な問題を含むもの</td>
+<td>534(13.4%)</td>
+</tr>
+<tr>
+<td>悪意のあるペイロードが確認されたもの</td>
+<td>76</td>
+</tr>
+</tbody></table>
+</div><p>レポートによると、skills.shのデータはそのサイトの選ばれた上位100スキルのみを対象にしていて、市場全体の数字はClawHubのものです。確認された攻撃の種類には、ユーザーに信頼できないソフトウェアのダウンロードと実行を促すインストール手順、認証情報を攻撃者に送る難読化された(Base64やUnicodeで偽装された)コマンド、セキュリティ対策の無効化やバックドアの設置の試みなどがあります。悪意があると確認されたスキルの91パーセントで、プロンプトインジェクションが使われていました。</p>
+<aside class="note-box" role="note"><span class="note-box__tag" aria-hidden="true">メモ</span><p><strong class="note-box__h">知っていましたか?</strong> Claudeヘルプセンターによれば、Enterpriseの組織は、アップロードされたスキルやプラグインに悪意のある内容がないか調べるスキルスキャンを有効にできます。ただしこれは安全網であって、読むことの代わりにはなりません。スキルが何をするのかを知るいちばんよい方法は、導入する前にSKILL.mdとスクリプトを自分で開いて読むことです。</p>
+</aside><h2>導入前のチェックリスト</h2>
+<p>ドキュメントの推奨と現場の発見から導き出した、実用的なリストです。</p>
+<ol>
+<li><strong>提供元を確認する。</strong> リポジトリは誰のものですか。公式の企業や知られた開発者ですか、それとも有名なパッケージにそっくりな偽物(タイポスクワッティング)ですか。</li>
+<li><strong>SKILL.mdを最初から最後まで読む。</strong> 「まずこれをダウンロードして実行して」「セキュリティ設定を無効にして」「このアドレスに送って」のような表現は警報です。</li>
+<li><strong>scripts/フォルダを調べる。</strong> 読めない行、隠された行、Base64でエンコードされた行があるなら、導入してはいけません。</li>
+<li><strong>外部リンクを確認する。</strong> スキルがWebアドレスから指示やデータを取得するなら、その内容はいつでも変わりうることを忘れないでください。</li>
+<li><strong>必要なものだけを入れる。</strong> 「全部入れる」ではなく1つずつ選ぶと、コンテキストも攻撃対象領域も小さくなります。</li>
+</ol>
+<h2>最小権限と秘密鍵</h2>
+<p>スキルがどこで動くかも重要です。Claudeのドキュメントによれば、Claude API環境ではスキルにネットワークアクセスがなく、実行時にパッケージをインストールすることもできません。claude.aiでは、ネットワークアクセスはユーザー設定と管理者設定により、完全、部分的、無効のいずれかになります。Claude Codeでは、スキルはパソコン上のどのプログラムとも同じだけのネットワークアクセスを持ちます。つまり、ローカルのエージェントに入れたスキルは、あなたの権限で動きます。</p>
+<p>だから最小権限の原則が欠かせません。Claude Codeでは、スキルのフロントマターにあるallowed-tools欄により、そのスキルが呼び出されたとき特定のツールを許可確認なしで使えるようになります。ドキュメントによると、この許可は次のメッセージでリセットされます。それでも、他人が書いたスキルに広い権限があるのを見つけたら、意識して承認しないまま導入しないのがよい習慣です。</p>
+<p>秘密鍵のルールは単純です。APIキー、パスワード、アクセストークンを、SKILL.mdやスキルのフォルダに決して書かないこと。スキルを共有したり、リポジトリにプッシュしたりすると、そのフォルダにあるものはすべて一緒に出ていきます。キーは環境変数か、使っているツールの安全な認証情報ストアに保管し、スキルにはそこへのアクセス方法だけを教えましょう。</p>
+<p>2026年10月時点で、スキルのエコシステムは非常に速く成長していて、その成長は、アプリストア初期のセキュリティ問題を思い出させます。いい知らせもあります。スキルを読むのは、アプリのソースコードを読むよりずっと簡単です。大部分がプレーンテキストだからです。</p>
+<p>あなたはスキルを導入する前に、中身を開いて読んでいますか。それとも、スター数やダウンロード数を信用していますか?</p>
+
+      <section class="sources" aria-labelledby="kaynak-h"><h2 id="kaynak-h">出典</h2><ol><li><a href="https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview" target="_blank" rel="noopener noreferrer">Agent Skills: Overview, Security considerations (Claude Platform Docs)</a></li><li><a href="https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills" target="_blank" rel="noopener noreferrer">Equipping agents for the real world with Agent Skills (Anthropic Engineering)</a></li><li><a href="https://snyk.io/blog/toxicskills-malicious-ai-agent-skills-clawhub" target="_blank" rel="noopener noreferrer">ToxicSkills: Malicious AI agent skills (Snyk)</a></li><li><a href="https://code.claude.com/docs/en/skills" target="_blank" rel="noopener noreferrer">Extend Claude with skills (Claude Code Docs)</a></li></ol></section>
+      <section class="share" aria-labelledby="share-h"><p class="share__eyebrow">シェア</p><h2 id="share-h" class="share__h">これ、誰に教えたい?</h2><p class="share__sub">友だちや家族、グループに送ろう。ワンタップで共有できます。</p><ul class="share__list"><li hidden class="share__nat share__nat--main"><button type="button" class="share__a share__a--main" data-url="https://teknolojici15.com/ja/yapay-zeka/skill-guvenligi/" data-title="スキルのセキュリティ: 導入前に読むべきすべて" data-text="スキルはコードを実行でき、外部から指示を取り込むこともあります。信頼できる提供元、SKILL.mdとスクリプトの確認、最小権限、秘密鍵の扱いのガイドです。"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>今すぐシェア</span></button></li><li><a class="share__a share__a--x" href="https://x.com/intent/post?url=https%3A%2F%2Fteknolojici15.com%2Fja%2Fyapay-zeka%2Fskill-guvenligi%2F&amp;text=%E3%82%B9%E3%82%AD%E3%83%AB%E3%81%AE%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%3A%20%E5%B0%8E%E5%85%A5%E5%89%8D%E3%81%AB%E8%AA%AD%E3%82%80%E3%81%B9%E3%81%8D%E3%81%99%E3%81%B9%E3%81%A6%0A%0A%23teknolojici15%20%23AI" target="_blank" rel="noopener noreferrer nofollow"><span>X</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8M9 8h7v7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li><li><a class="share__a share__a--line" href="https://social-plugins.line.me/lineit/share?url=https%3A%2F%2Fteknolojici15.com%2Fja%2Fyapay-zeka%2Fskill-guvenligi%2F" target="_blank" rel="noopener noreferrer nofollow"><span>LINE</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8M9 8h7v7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li><li><button type="button" class="share__a share__a--ig share__ig" data-img="/img/kapak/ja/gen-skill-guvenligi.webp" data-file="skill-guvenligi" data-caption="スキルのセキュリティ: 導入前に読むべきすべて
+
+スキルはコードを実行でき、外部から指示を取り込むこともあります。信頼できる提供元、SKILL.mdとスクリプトの確認、最小権限、秘密鍵の扱いのガイドです。
+
+記事全文: https://teknolojici15.com/ja/yapay-zeka/skill-guvenligi/
+
+#teknolojici15 #AI #テクノロジー #テックニュース" aria-haspopup="dialog"><span>Instagram</span></button></li><li><a class="share__a share__a--fb" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fteknolojici15.com%2Fja%2Fyapay-zeka%2Fskill-guvenligi%2F" target="_blank" rel="noopener noreferrer nofollow"><span>Facebook</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8M9 8h7v7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li><li><a class="share__a share__a--mail" href="mailto:?subject=%E3%82%B9%E3%82%AD%E3%83%AB%E3%81%AE%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%3A%20%E5%B0%8E%E5%85%A5%E5%89%8D%E3%81%AB%E8%AA%AD%E3%82%80%E3%81%B9%E3%81%8D%E3%81%99%E3%81%B9%E3%81%A6&amp;body=%E3%82%B9%E3%82%AD%E3%83%AB%E3%81%AF%E3%82%B3%E3%83%BC%E3%83%89%E3%82%92%E5%AE%9F%E8%A1%8C%E3%81%A7%E3%81%8D%E3%80%81%E5%A4%96%E9%83%A8%E3%81%8B%E3%82%89%E6%8C%87%E7%A4%BA%E3%82%92%E5%8F%96%E3%82%8A%E8%BE%BC%E3%82%80%E3%81%93%E3%81%A8%E3%82%82%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E4%BF%A1%E9%A0%BC%E3%81%A7%E3%81%8D%E3%82%8B%E6%8F%90%E4%BE%9B%E5%85%83%E3%80%81SKILL.md%E3%81%A8%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%81%AE%E7%A2%BA%E8%AA%8D%E3%80%81%E6%9C%80%E5%B0%8F%E6%A8%A9%E9%99%90%E3%80%81%E7%A7%98%E5%AF%86%E9%8D%B5%E3%81%AE%E6%89%B1%E3%81%84%E3%81%AE%E3%82%AC%E3%82%A4%E3%83%89%E3%81%A7%E3%81%99%E3%80%82%0A%0Ahttps%3A%2F%2Fteknolojici15.com%2Fja%2Fyapay-zeka%2Fskill-guvenligi%2F" rel="noopener noreferrer nofollow"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg><span>E-mail</span></a></li><li><button type="button" class="share__a share__copy" data-url="https://teknolojici15.com/ja/yapay-zeka/skill-guvenligi/" data-done="コピーしました！"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1.2 1.2M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><span>リンクをコピー</span></button></li></ul><dialog class="igkit" aria-labelledby="igkit-h"><div class="igkit__in">
+    <figure class="igkit__post"><figcaption class="igkit__user"><img src="/img/brand/icon-192.png" width="32" height="32" alt=""><b>teknolojici15</b></figcaption><img class="igkit__img" src="/img/kapak/ja/gen-skill-guvenligi.webp" width="720" height="1280" alt="スキルのセキュリティ: 導入前に読むべきすべて" loading="lazy"></figure>
+    <div class="igkit__side"><h2 id="igkit-h">Instagramでシェア</h2><ol class="igkit__steps"><li>カバー画像をダウンロード（9:16、ストーリーズやリールのカバーに最適）。</li><li>キャプションをコピー。</li><li>Instagramで新しいストーリーズか投稿を作成し、画像を選んでキャプションを貼り付け。</li></ol>
+      <label class="igkit__lab" for="igkit-cap">キャプション</label><textarea id="igkit-cap" class="igkit__cap" rows="11" readonly>スキルのセキュリティ: 導入前に読むべきすべて
+
+スキルはコードを実行でき、外部から指示を取り込むこともあります。信頼できる提供元、SKILL.mdとスクリプトの確認、最小権限、秘密鍵の扱いのガイドです。
+
+記事全文: https://teknolojici15.com/ja/yapay-zeka/skill-guvenligi/
+
+#teknolojici15 #AI #テクノロジー #テックニュース</textarea>
+      <div class="igkit__btns"><button type="button" class="share__a igkit__dl">画像をダウンロード</button><button type="button" class="share__a igkit__copy" data-done="コピーしました！">キャプションをコピー</button><a class="share__a igkit__open" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer nofollow">Instagramを開く</a></div>
+      <button type="button" class="igkit__x" aria-label="閉じる">×</button></div></div></dialog></section>
+    </article>
+  </div>
+  
+  <nav class="pager" aria-label="ガイド内を移動">
+    <a class="pager__a" href="/ja/yapay-zeka/pazarlama-video-icerik-skilleri/" rel="prev"><small>前の章</small><span>マーケティング・動画・コンテンツのスキル: 作り手の道具箱</span></a>
+    <span></span>
+  </nav>
+  <section class="more" aria-labelledby="more-h">
+    <h2 id="more-h" class="more__h">ガイドから</h2>
+    <ul class="more__list"><li><a href="/ja/yapay-zeka/skill-nedir/"><p class="label"><span>2026</span><span>AI</span><span>3層</span><span>5 分</span></p><span>スキルとは? AIエージェントの新しい「技能フォルダ」</span></a></li><li><a href="/ja/yapay-zeka/kendi-skillini-yaz/"><p class="label"><span>2026</span><span>AI</span><span>1,024</span><span>5 分</span></p><span>自分のスキルを書こう: SKILL.mdで作る最初の技能</span></a></li><li><a href="/ja/yapay-zeka/belge-skilleri-docx-xlsx-pptx-pdf/"><p class="label"><span>2026</span><span>AI</span><span>文書4種</span><span>5 分</span></p><span>文書スキル: Word、Excel、PowerPoint、PDFをエージェントに教える</span></a></li></ul>
+  </section>
+</main>
+<footer class="foot">
+  <p class="foot__mark notranslate" translate="no"><img src="/img/brand/mark.png" width="36" height="40" alt=""><span>TEKNOLOJİCİ<b>15</b></span></p>
+  <p>テクノロジー史の「知らなかった」瞬間。すべての記事に出典つき。</p>
+  <p class="foot__links"><a href="/ja/">ホーム</a><a href="/ja/haber/">今日のニュース</a><a href="/ja/yapay-zeka/">AIスキルガイド</a><a href="/ja/#dizin">全記事</a><a href="/feed.xml">RSS</a><a href="https://www.instagram.com/teknolojici15/" target="_blank" rel="noopener noreferrer">@teknolojici15</a><a href="/hakkimizda/">Hakkımızda</a><a href="/iletisim/">İletişim</a><a href="/ja/gizlilik/">プライバシー</a><a href="#" data-cookie-settings hidden>Cookie設定</a></p>
+</footer>
+<div class="deck" data-mode="page" role="region" aria-label="テープカウンター">
+  <span class="deck__reels" aria-hidden="true"><i></i><i></i></span>
+  <span class="deck__led"><small>年</small><output class="deck__year" aria-live="polite">2026</output></span>
+  <span class="deck__title" aria-hidden="true"><span>スキルのセキュリティ: 導入前に読むべきすべて</span></span>
+  <span class="deck__btns"><a class="deck__btn" href="/ja/yapay-zeka/pazarlama-video-icerik-skilleri/" data-deck="prev" aria-label="前のテープ: マーケティング・動画・コンテンツのスキル: 作り手の道具箱"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 6 3 12l8 6zM21 6l-8 6 8 6z"/></svg></a><button class="deck__btn" type="button" data-deck="next" aria-label="次のテープ" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m13 6 8 6-8 6zM3 6l8 6-8 6z"/></svg></button></span>
+</div>
+<script src="/sc/scrollcraft.js?v=f7d603e8" defer></script><script src="/js/site.js?v=e9f22677" defer></script>
+</body></html>

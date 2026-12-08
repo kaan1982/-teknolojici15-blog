@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="sv-SE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>2038-problemet: varför går vissa datorer tillbaka till 1901?</title>
+<meta name="description" content="Den 32-bitars Unix-tiden tar slut den 19 januari 2038 kl. 03:14:07 UTC, och äldre system kan tro att datumet är den 13 december 1901. Vad är 2038-problemet…">
+<link rel="canonical" href="https://teknolojici15.com/sv/yazi/2038-problemi/">
+<meta name="theme-color" content="#0D0B20">
+<meta name="robots" content="noindex, follow">
+<meta name="t15:langs" content="tr=/yazi/2038-problemi/ en=/en/yazi/2038-problemi/ de=/de/yazi/2038-problemi/ fr=/fr/yazi/2038-problemi/ it=/it/yazi/2038-problemi/ nl=/nl/yazi/2038-problemi/ sv=/sv/yazi/2038-problemi/ ar=/ar/yazi/2038-problemi/ ja=/ja/yazi/2038-problemi/"><script src="/js/lang.js?v=fcd26c2a"></script>
+<meta property="og:type" content="article"><meta property="og:site_name" content="Teknolojici15"><meta property="og:locale" content="sv_SE">
+<meta property="og:title" content="2038-problemet: varför går vissa datorer tillbaka till 1901?"><meta property="og:description" content="Den 32-bitars Unix-tiden tar slut den 19 januari 2038 kl. 03:14:07 UTC, och äldre system kan tro att datumet är den 13 december 1901. Vad är 2038-problemet…"><meta property="og:url" content="https://teknolojici15.com/sv/yazi/2038-problemi/"><meta property="og:image" content="https://teknolojici15.com/img/kapak/sv/hook16-2038problemi.webp">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="2038-problemet: varför går vissa datorer tillbaka till 1901?"><meta name="twitter:description" content="Den 32-bitars Unix-tiden tar slut den 19 januari 2038 kl. 03:14:07 UTC, och äldre system kan tro att datumet är den 13 december 1901. Vad är 2038-problemet…"><meta name="twitter:image" content="https://teknolojici15.com/img/kapak/sv/hook16-2038problemi.webp">
+<link rel="icon" type="image/png" href="/img/brand/icon-192.png"><link rel="apple-touch-icon" href="/img/brand/icon-192.png">
+<link rel="alternate" type="application/rss+xml" title="Teknolojici15" href="/feed.xml">
+<link rel="preload" href="/fonts/archivo-wdth.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/sc/scrollcraft.css?v=039fa57f"><link rel="stylesheet" href="/css/site.css?v=b4d731a6">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"2038-problemet: varför går vissa datorer tillbaka till 1901?","description":"Den 32-bitars Unix-tiden tar slut den 19 januari 2038 kl. 03:14:07 UTC, och äldre system kan tro att datumet är den 13 december 1901. Vad är 2038-problemet och hur löses det?","datePublished":"2026-10-25","dateModified":"2026-10-25","inLanguage":"sv-SE","mainEntityOfPage":{"@type":"WebPage","@id":"https://teknolojici15.com/sv/yazi/2038-problemi/"},"isPartOf":{"@id":"https://teknolojici15.com/sv/#site"},"url":"https://teknolojici15.com/sv/yazi/2038-problemi/","image":"https://teknolojici15.com/img/kapak/sv/hook16-2038problemi.webp","author":{"@type":"Organization","@id":"https://teknolojici15.com/#org","name":"Teknolojici15","url":"https://teknolojici15.com/"},"publisher":{"@type":"Organization","@id":"https://teknolojici15.com/#org","name":"Teknolojici15","url":"https://teknolojici15.com/","logo":"https://teknolojici15.com/img/brand/icon-512.png","sameAs":["https://www.instagram.com/teknolojici15/"]},"articleSection":"Datorer","citation":[{"@type":"CreativeWork","name":"Year 2038 problem (Wikipedia)","url":"https://en.wikipedia.org/wiki/Year_2038_problem"},{"@type":"CreativeWork","name":"Linux 5.6 Is The First Kernel For 32-Bit Systems Ready To Run Past Year 2038 (Phoronix)","url":"https://www.phoronix.com/news/Linux-5.6-32-bit-Past-Y2038"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startsida","item":"https://teknolojici15.com/sv/"},{"@type":"ListItem","position":2,"name":"Artiklar","item":"https://teknolojici15.com/sv/#dizin"},{"@type":"ListItem","position":3,"name":"2038-problemet: varför går vissa datorer tillbaka till 1901?","item":"https://teknolojici15.com/sv/yazi/2038-problemi/"}]}</script>
+<meta property="article:published_time" content="2026-10-25"><meta property="article:section" content="Datorer">
+<meta name="t15:kind" content="post"><meta name="t15:slug" content="2038-problemi"><meta name="google-adsense-account" content="ca-pub-8049650415512136">
+<script src="/js/g.js?v=440e75b2"></script>
+</head>
+<body class="post">
+<a class="skip" href="#icerik">Hoppa till innehållet</a>
+<span data-sc-progress></span><div class="sc-grain" aria-hidden="true"></div><div class="scan" aria-hidden="true"></div>
+<header class="bar">
+  <a class="bar__mark notranslate" translate="no" href="/sv/" aria-label="Teknolojici15 startsida"><img src="/img/brand/mark.png" width="36" height="40" alt=""><span>TEKNOLOJİCİ<b>15</b></span></a>
+  <nav class="bar__nav" aria-label="Huvudmeny">
+    <a href="/sv/#haberler">Nyheter</a>
+    <a class="bar__news" href="/sv/#yol">Vägen till 2026</a>
+    <a class="bar__ai" href="/sv/yapay-zeka/">AI</a>
+    <a href="/sv/#dizin" aria-current="page">Alla artiklar</a>
+    <a class="bar__ig" href="https://www.instagram.com/teknolojici15/" target="_blank" rel="noopener noreferrer">Instagram</a>
+    <details class="lang notranslate" translate="no">
+    <summary aria-label="Välj språk (9)"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></svg><span>SV</span></summary>
+    <div class="lang__panel">
+      <p class="lang__k">SPRÅK · LANGUAGE · 9</p>
+      <ul class="lang__list"><li><a href="/yazi/2038-problemi/" lang="tr-TR" hreflang="tr-TR" data-l="tr">Türkçe <small>original</small></a></li><li><a href="/en/yazi/2038-problemi/" lang="en" hreflang="en" data-l="en">English</a></li><li><a href="/de/yazi/2038-problemi/" lang="de-DE" hreflang="de-DE" data-l="de">Deutsch</a></li><li><a href="/fr/yazi/2038-problemi/" lang="fr-FR" hreflang="fr-FR" data-l="fr">Français</a></li><li><a href="/it/yazi/2038-problemi/" lang="it-IT" hreflang="it-IT" data-l="it">Italiano</a></li><li><a href="/nl/yazi/2038-problemi/" lang="nl-NL" hreflang="nl-NL" data-l="nl">Nederlands</a></li><li><a href="/sv/yazi/2038-problemi/" lang="sv-SE" hreflang="sv-SE" data-l="sv" aria-current="true" class="is-current">Svenska</a></li><li><a href="/ar/yazi/2038-problemi/" lang="ar" hreflang="ar" data-l="ar">العربية</a></li><li><a href="/ja/yazi/2038-problemi/" lang="ja-JP" hreflang="ja-JP" data-l="ja">日本語</a></li></ul>
+      <p class="lang__note">Alla språk är översatta inom själva sajten. Originaltexten är på turkiska.</p>
+    </div>
+  </details>
+  </nav>
+</header>
+<main id="icerik" class="post__wrap">
+  
+  <nav class="crumbs" aria-label="Plats"><a href="/sv/">Startsida</a><span aria-hidden="true">/</span><a href="/sv/#dizin">Artiklar</a><span aria-hidden="true">/</span><span aria-current="page">2038-problemet: varför går vissa datorer tillbaka till 1901?</span></nav>
+  <header class="post__head" data-sc-in data-sc-stagger="50">
+    <p class="label"><span>2038</span><span>Datorer</span><span>03:14:07</span><span>4 min</span></p>
+    <h1 class="post__h">2038-problemet: varför går vissa datorer tillbaka till 1901?</h1>
+    <p class="post__lede">Den 32-bitars Unix-tiden tar slut den 19 januari 2038 kl. 03:14:07 UTC, och äldre system kan tro att datumet är den 13 december 1901. Vad är 2038-problemet och hur löses det?</p>
+    <p class="post__meta"><time datetime="2026-10-25">25 oktober 2026</time> · <a href="https://www.instagram.com/teknolojici15/" target="_blank" rel="noopener noreferrer">Videon på Instagram</a></p>
+    <div class="sharetop" role="group" aria-label="Dela"><span class="sharetop__k">Dela</span><a class="sharetop__a share__a--wa" href="https://wa.me/?text=*2038-problemet%3A%20varf%C3%B6r%20g%C3%A5r%20vissa%20datorer%20tillbaka%20till%201901%3F*%0A%0ADen%2032-bitars%20Unix-tiden%20tar%20slut%20den%2019%20januari%202038%20kl.%2003%3A14%3A07%20UTC%2C%20och%20%C3%A4ldre%20system%20kan%20tro%20att%20datumet%20%C3%A4r%20den%2013%20december%201901.%20Vad%20%C3%A4r%202038-problemet%20och%20hur%20l%C3%B6ses%20det%3F%0A%0Ahttps%3A%2F%2Fteknolojici15.com%2Fsv%2Fyazi%2F2038-problemi%2F" target="_blank" rel="noopener noreferrer nofollow">WhatsApp</a><a class="sharetop__a share__a--x" href="https://x.com/intent/post?url=https%3A%2F%2Fteknolojici15.com%2Fsv%2Fyazi%2F2038-problemi%2F&amp;text=2038-problemet%3A%20varf%C3%B6r%20g%C3%A5r%20vissa%20datorer%20tillbaka%20till%201901%3F%0A%0A%23teknolojici15%20%23teknik" target="_blank" rel="noopener noreferrer nofollow">X</a><a class="sharetop__a share__a--fb" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fteknolojici15.com%2Fsv%2Fyazi%2F2038-problemi%2F" target="_blank" rel="noopener noreferrer nofollow">Facebook</a><button type="button" class="sharetop__a share__copy" data-url="https://teknolojici15.com/sv/yazi/2038-problemi/" data-done="Kopierad!">Kopiera länk</button></div>
+  </header>
+  <div class="post__grid">
+    <aside class="post__side">
+      <div class="sleeve sleeve--img"><img src="/img/kapak/sv/hook16-2038problemi.webp" width="720" height="1280" alt="2038-problemet: varför går vissa datorer tillbaka till 1901?: @teknolojici15 videoomslag" fetchpriority="high" decoding="async"><span class="sleeve__spine" aria-hidden="true">2038</span></div><p class="bigfact"><span>03:14:07</span><small>19 januari 2038, UTC: gränsen för 32 bitar</small></p>
+    </aside>
+    <article class="prose">
+      <p>Inför år 2000 pratade hela världen om ett datorfel som kallades &quot;Y2K&quot;. Nu är nästa datum på väg: den 19 januari 2038. Den dagen, en sekund efter kl. 03:14:07 (UTC), kan vissa gamla datorer plötsligt vrida kalendern tillbaka till 1901. Det är inget science fiction-scenario, utan ett enkelt matematiskt problem.</p>
+<h2>Hur räknar datorer tid?</h2>
+<p>Unix och många system som härstammar från det håller inte tiden som en klocka eller en kalender, utan som ett enda tal. Det talet är antalet sekunder som har gått sedan midnatt den 1 januari 1970 (UTC). Det kallas &quot;Unix-tid&quot;.</p>
+<p>Problemet är att det här talet i många äldre system lagras som ett 32-bitars heltal med tecken. Det största värdet ett 32-bitars tal med tecken kan anta är 2 147 483 647, alltså 2 upphöjt till 31 minus 1. Så många sekunder motsvarar ungefär 68 år. &quot;Med tecken&quot; betyder att en bit är reserverad för att visa om talet är positivt eller negativt. Därför används inte alla 32 bitar för storleken, utan 31.</p>
+<p>Lägger man 68 år till 1970 hamnar man i 2038. Räkningen pekar exakt på den 19 januari 2038 kl. 03:14:07 UTC.</p>
+<h2>Vad händer en sekund senare?</h2>
+<p>En sekund efter att räknaren nått sitt största värde svämmar den över. Tänk på de gamla mekaniska vägmätarna i bilar: efter 999 999 slår de över till 000 000. Här händer något liknande, men eftersom talet har tecken blir värdet i stället ett mycket stort negativt tal.</p>
+<p>Ett drabbat system tolkar det negativa talet som sekunder räknade bakåt från 1970. Resultatet: datumet visas som den 13 december 1901, kl. 20:45:52 (UTC). En dator som plötsligt har hoppat 136 år bakåt i tiden; certifikat, timers, loggar och datumjämförelser kan börja fungera fel.</p>
+<aside class="note-box" role="note"><span class="note-box__tag" aria-hidden="true">OBS</span><p><strong class="note-box__h">Visste du det?</strong> Det här problemet har redan dykt upp i en del programvara utan att vänta till 2038. Enligt Wikipedia kraschade programvaran AOLserver 2006 när den passerade 2038-gränsen, eftersom ett timeout-värde hade satts en miljard sekunder framåt. Alltså kan varje program som räknar ut ett &quot;framtida datum&quot; redan nu stöta på gränsen. En liknande 32-bitarsgräns orsakade problem i Microsoft Exchange 2022: versionsnumret på en uppdatering lästes som en tidsstämpel och passerade gränsen, och då slutade funktionerna för skanning efter skadlig kod att fungera.</p>
+</aside><h2>Vilka riskerar mest?</h2>
+<p>De allra flesta moderna telefoner och datorer du använder dagligen har numera 64-bitars tidsvärden. Den verkliga risken finns i system som körs i många år utan att uppdateras. Wikipedia lyfter särskilt fram äldre (legacy) system och inbyggda system: industriella styrenheter, vissa nätverksenheter, system i fordon, alltså maskiner som installeras en gång och sedan glöms bort.</p>
+<p>Eftersom sådana enheter inte uppdateras ofta kan det när 2038 kommer fortfarande finnas en komponent i dem som räknar tid med 32 bitar.</p>
+<div class="tbl-wrap"><table>
+<thead>
+<tr>
+<th>32-bitars tid med tecken</th>
+<th>64-bitars tid med tecken</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Största värde 2 147 483 647</td>
+<td>Ett mycket större intervall</td>
+</tr>
+<tr>
+<td>Gräns: 19 januari 2038</td>
+<td>Gräns: om cirka 292 miljarder år</td>
+</tr>
+<tr>
+<td>Gamla och inbyggda system</td>
+<td>Moderna operativsystem</td>
+</tr>
+</tbody></table>
+</div><h2>Lösningen: en större räknare</h2>
+<p>Svårigheten här är mer praktisk än teknisk. Att ändra storleken på talet som håller tiden kan påverka varje program som använder det talet, varje filformat och varje databasfält. Att rätta en enda rad är lätt; att hitta och uppdatera all programvara inuti en enhet kan ta år.</p>
+<p>Lösningen är enkel i idé: håll tiden som ett 64-bitars tal med tecken. Enligt Wikipedia skjuter det upp överflödet till cirka 292 miljarder år fram i tiden. Alltså långt bortom universums nuvarande ålder.</p>
+<p>Den här övergången har pågått i flera år. Enligt Phoronix nyhet från januari 2020 förbereddes Linux 5.6 som den första stora kärnversionen som kan lägga grunden för att 32-bitarssystem ska kunna köra efter 2038. Wikipedia anger att Linux 5.6, som kom 2020, lade till stöd för 64-bitars tid på 32-bitarsarkitekturer. För att det ska fungera måste även applikationerna kompileras om med 64-bitars tid.</p>
+<p>Ett annat lösningsförslag är att göra talet utan tecken (unsigned). Men det flyttar bara gränsen till 2106 och förstör användningen av datum före 1970. Därför ses övergången till 64 bitar som den verkliga vägen.</p>
+<p>Y2K blev ingen stor katastrof eftersom folk arbetade i förväg; tror du att samma tysta hjältemod upprepas under åren fram till 2038?</p>
+
+      <section class="sources" aria-labelledby="kaynak-h"><h2 id="kaynak-h">Källor</h2><ol><li><a href="https://en.wikipedia.org/wiki/Year_2038_problem" target="_blank" rel="noopener noreferrer">Year 2038 problem (Wikipedia)</a></li><li><a href="https://www.phoronix.com/news/Linux-5.6-32-bit-Past-Y2038" target="_blank" rel="noopener noreferrer">Linux 5.6 Is The First Kernel For 32-Bit Systems Ready To Run Past Year 2038 (Phoronix)</a></li></ol></section>
+      <section class="share" aria-labelledby="share-h"><p class="share__eyebrow">Dela</p><h2 id="share-h" class="share__h">Vem behöver veta det här?</h2><p class="share__sub">Skicka det till en vän, familjen eller gruppchatten. Ett tryck räcker.</p><ul class="share__list"><li hidden class="share__nat share__nat--main"><button type="button" class="share__a share__a--main" data-url="https://teknolojici15.com/sv/yazi/2038-problemi/" data-title="2038-problemet: varför går vissa datorer tillbaka till 1901?" data-text="Den 32-bitars Unix-tiden tar slut den 19 januari 2038 kl. 03:14:07 UTC, och äldre system kan tro att datumet är den 13 december 1901. Vad är 2038-problemet och hur löses det?"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Dela nu</span></button></li><li><a class="share__a share__a--wa" href="https://wa.me/?text=*2038-problemet%3A%20varf%C3%B6r%20g%C3%A5r%20vissa%20datorer%20tillbaka%20till%201901%3F*%0A%0ADen%2032-bitars%20Unix-tiden%20tar%20slut%20den%2019%20januari%202038%20kl.%2003%3A14%3A07%20UTC%2C%20och%20%C3%A4ldre%20system%20kan%20tro%20att%20datumet%20%C3%A4r%20den%2013%20december%201901.%20Vad%20%C3%A4r%202038-problemet%20och%20hur%20l%C3%B6ses%20det%3F%0A%0Ahttps%3A%2F%2Fteknolojici15.com%2Fsv%2Fyazi%2F2038-problemi%2F" target="_blank" rel="noopener noreferrer nofollow"><span>WhatsApp</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8M9 8h7v7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li><li><button type="button" class="share__a share__a--ig share__ig" data-img="/img/kapak/sv/hook16-2038problemi.webp" data-file="2038-problemi" data-caption="2038-problemet: varför går vissa datorer tillbaka till 1901?
+
+Den 32-bitars Unix-tiden tar slut den 19 januari 2038 kl. 03:14:07 UTC, och äldre system kan tro att datumet är den 13 december 1901. Vad är 2038-problemet och hur löses det?
+
+Hela nyheten: https://teknolojici15.com/sv/yazi/2038-problemi/
+
+#teknolojici15 #teknik #tekniknyheter" aria-haspopup="dialog"><span>Instagram</span></button></li><li><a class="share__a share__a--x" href="https://x.com/intent/post?url=https%3A%2F%2Fteknolojici15.com%2Fsv%2Fyazi%2F2038-problemi%2F&amp;text=2038-problemet%3A%20varf%C3%B6r%20g%C3%A5r%20vissa%20datorer%20tillbaka%20till%201901%3F%0A%0A%23teknolojici15%20%23teknik" target="_blank" rel="noopener noreferrer nofollow"><span>X</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8M9 8h7v7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li><li><a class="share__a share__a--fb" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fteknolojici15.com%2Fsv%2Fyazi%2F2038-problemi%2F" target="_blank" rel="noopener noreferrer nofollow"><span>Facebook</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8M9 8h7v7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li><li><a class="share__a share__a--li" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fteknolojici15.com%2Fsv%2Fyazi%2F2038-problemi%2F" target="_blank" rel="noopener noreferrer nofollow"><span>LinkedIn</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8M9 8h7v7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li><li><a class="share__a share__a--tg" href="https://t.me/share/url?url=https%3A%2F%2Fteknolojici15.com%2Fsv%2Fyazi%2F2038-problemi%2F&amp;text=**2038-problemet%3A%20varf%C3%B6r%20g%C3%A5r%20vissa%20datorer%20tillbaka%20till%201901%3F**%0A%0ADen%2032-bitars%20Unix-tiden%20tar%20slut%20den%2019%20januari%202038%20kl.%2003%3A14%3A07%20UTC%2C%20och%20%C3%A4ldre%20system%20kan%20tro%20att%20datumet%20%C3%A4r%20den%2013%20december%201901.%20Vad%20%C3%A4r%202038-problemet%20och%20hur%20l%C3%B6ses%20det%3F" target="_blank" rel="noopener noreferrer nofollow"><span>Telegram</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8M9 8h7v7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li><li><a class="share__a share__a--mail" href="mailto:?subject=2038-problemet%3A%20varf%C3%B6r%20g%C3%A5r%20vissa%20datorer%20tillbaka%20till%201901%3F&amp;body=Den%2032-bitars%20Unix-tiden%20tar%20slut%20den%2019%20januari%202038%20kl.%2003%3A14%3A07%20UTC%2C%20och%20%C3%A4ldre%20system%20kan%20tro%20att%20datumet%20%C3%A4r%20den%2013%20december%201901.%20Vad%20%C3%A4r%202038-problemet%20och%20hur%20l%C3%B6ses%20det%3F%0A%0Ahttps%3A%2F%2Fteknolojici15.com%2Fsv%2Fyazi%2F2038-problemi%2F" rel="noopener noreferrer nofollow"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg><span>E-mail</span></a></li><li><button type="button" class="share__a share__copy" data-url="https://teknolojici15.com/sv/yazi/2038-problemi/" data-done="Kopierad!"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1.2 1.2M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><span>Kopiera länk</span></button></li></ul><dialog class="igkit" aria-labelledby="igkit-h"><div class="igkit__in">
+    <figure class="igkit__post"><figcaption class="igkit__user"><img src="/img/brand/icon-192.png" width="32" height="32" alt=""><b>teknolojici15</b></figcaption><img class="igkit__img" src="/img/kapak/sv/hook16-2038problemi.webp" width="720" height="1280" alt="2038-problemet: varför går vissa datorer tillbaka till 1901?" loading="lazy"></figure>
+    <div class="igkit__side"><h2 id="igkit-h">Dela på Instagram</h2><ol class="igkit__steps"><li>Ladda ner omslagsbilden (9:16, passar för Stories och Reels).</li><li>Kopiera bildtexten.</li><li>Skapa en ny Story eller ett inlägg i Instagram, välj bilden och klistra in texten.</li></ol>
+      <label class="igkit__lab" for="igkit-cap">Bildtext</label><textarea id="igkit-cap" class="igkit__cap" rows="11" readonly>2038-problemet: varför går vissa datorer tillbaka till 1901?
+
+Den 32-bitars Unix-tiden tar slut den 19 januari 2038 kl. 03:14:07 UTC, och äldre system kan tro att datumet är den 13 december 1901. Vad är 2038-problemet och hur löses det?
+
+Hela nyheten: https://teknolojici15.com/sv/yazi/2038-problemi/
+
+#teknolojici15 #teknik #tekniknyheter</textarea>
+      <div class="igkit__btns"><button type="button" class="share__a igkit__dl">Ladda ner bild</button><button type="button" class="share__a igkit__copy" data-done="Kopierad!">Kopiera bildtext</button><a class="share__a igkit__open" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer nofollow">Öppna Instagram</a></div>
+      <button type="button" class="igkit__x" aria-label="Stäng">×</button></div></div></dialog></section>
+    </article>
+  </div>
+  
+  <nav class="pager" aria-label="Navigera i tidslinjen">
+    <a class="pager__a" href="/sv/yazi/whatsapp-brian-acton-facebook-reddi/" rel="prev"><small>⏪ 2009-2014</small><span>Mannen som Facebook inte anställde: WhatsApp och 19 miljarder dollar</span></a>
+    <span></span>
+  </nav>
+  <section class="more" aria-labelledby="more-h">
+    <h2 id="more-h" class="more__h">Från samma hylla</h2>
+    <ul class="more__list"><li><a href="/sv/yazi/eniac-30-ton/"><p class="label"><span>1946</span><span>Datorer</span><span>30 TON</span><span>4 min</span></p><span>ENIAC: datorn som vägde 30 ton och fyllde ett rum</span></a></li><li><a href="/sv/yazi/ilk-bilgisayar-bocegi-1947/"><p class="label"><span>1947</span><span>Datorer</span><span>4 min</span></p><span>Den första riktiga buggen i en dator: nattfjärilen från 1947</span></a></li><li><a href="/sv/yazi/ilk-hard-disk-ibm-350-ramac-1956/"><p class="label"><span>1956</span><span>Datorer</span><span>3,75 MB</span><span>4 min</span></p><span>Den första hårddisken vägde ett ton: IBM 350 RAMAC (1956)</span></a></li></ul>
+  </section>
+</main>
+<footer class="foot">
+  <p class="foot__mark notranslate" translate="no"><img src="/img/brand/mark.png" width="36" height="40" alt=""><span>TEKNOLOJİCİ<b>15</b></span></p>
+  <p>Teknikhistoriens &quot;det visste du inte&quot;-ögonblick. Varje artikel med källor.</p>
+  <p class="foot__links"><a href="/sv/">Startsida</a><a href="/sv/haber/">Dagens nyheter</a><a href="/sv/yapay-zeka/">Guide till AI-skills</a><a href="/sv/#dizin">Alla artiklar</a><a href="/feed.xml">RSS</a><a href="https://www.instagram.com/teknolojici15/" target="_blank" rel="noopener noreferrer">@teknolojici15</a><a href="/hakkimizda/">Hakkımızda</a><a href="/iletisim/">İletişim</a><a href="/sv/gizlilik/">Integritet</a><a href="#" data-cookie-settings hidden>Cookie-inställningar</a></p>
+</footer>
+<div class="deck" data-mode="page" role="region" aria-label="Bandräknare">
+  <span class="deck__reels" aria-hidden="true"><i></i><i></i></span>
+  <span class="deck__led"><small>ÅR</small><output class="deck__year" aria-live="polite">2038</output></span>
+  <span class="deck__title" aria-hidden="true"><span>2038-problemet: varför går vissa datorer tillbaka till 1901?</span></span>
+  <span class="deck__btns"><a class="deck__btn" href="/sv/yazi/whatsapp-brian-acton-facebook-reddi/" data-deck="prev" aria-label="Föregående band: Mannen som Facebook inte anställde: WhatsApp och 19 miljarder dollar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 6 3 12l8 6zM21 6l-8 6 8 6z"/></svg></a><button class="deck__btn" type="button" data-deck="next" aria-label="Nästa band" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m13 6 8 6-8 6zM3 6l8 6-8 6z"/></svg></button></span>
+</div>
+<script src="/sc/scrollcraft.js?v=f7d603e8" defer></script><script src="/js/site.js?v=e9f22677" defer></script>
+</body></html>

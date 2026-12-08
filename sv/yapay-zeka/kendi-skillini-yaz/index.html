@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="sv-SE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Skriv din egen skill: din första färdighet steg för steg med SKILL.md</title>
+<meta name="description" content="En mapp, en SKILL.md och en väl skriven beskrivning. Stegen för att skriva din egen Agent Skill, beskrivningsfältets betydelse och hur du testar.">
+<link rel="canonical" href="https://teknolojici15.com/sv/yapay-zeka/kendi-skillini-yaz/">
+<meta name="theme-color" content="#0D0B20">
+<meta name="robots" content="noindex, follow">
+<meta name="t15:langs" content="tr=/yapay-zeka/kendi-skillini-yaz/ en=/en/yapay-zeka/kendi-skillini-yaz/ de=/de/yapay-zeka/kendi-skillini-yaz/ fr=/fr/yapay-zeka/kendi-skillini-yaz/ it=/it/yapay-zeka/kendi-skillini-yaz/ nl=/nl/yapay-zeka/kendi-skillini-yaz/ sv=/sv/yapay-zeka/kendi-skillini-yaz/ ar=/ar/yapay-zeka/kendi-skillini-yaz/ ja=/ja/yapay-zeka/kendi-skillini-yaz/"><script src="/js/lang.js?v=fcd26c2a"></script>
+<meta property="og:type" content="article"><meta property="og:site_name" content="Teknolojici15"><meta property="og:locale" content="sv_SE">
+<meta property="og:title" content="Skriv din egen skill: din första färdighet steg för steg med SKILL.md"><meta property="og:description" content="En mapp, en SKILL.md och en väl skriven beskrivning. Stegen för att skriva din egen Agent Skill, beskrivningsfältets betydelse och hur du testar."><meta property="og:url" content="https://teknolojici15.com/sv/yapay-zeka/kendi-skillini-yaz/"><meta property="og:image" content="https://teknolojici15.com/img/kapak/sv/gen-kendi-skillini-yaz.webp">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Skriv din egen skill: din första färdighet steg för steg med SKILL.md"><meta name="twitter:description" content="En mapp, en SKILL.md och en väl skriven beskrivning. Stegen för att skriva din egen Agent Skill, beskrivningsfältets betydelse och hur du testar."><meta name="twitter:image" content="https://teknolojici15.com/img/kapak/sv/gen-kendi-skillini-yaz.webp">
+<link rel="icon" type="image/png" href="/img/brand/icon-192.png"><link rel="apple-touch-icon" href="/img/brand/icon-192.png">
+<link rel="alternate" type="application/rss+xml" title="Teknolojici15" href="/feed.xml">
+<link rel="preload" href="/fonts/archivo-wdth.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/sc/scrollcraft.css?v=039fa57f"><link rel="stylesheet" href="/css/site.css?v=b4d731a6">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Skriv din egen skill: din första färdighet steg för steg med SKILL.md","description":"En mapp, en SKILL.md och en väl skriven beskrivning. Stegen för att skriva din egen Agent Skill, beskrivningsfältets betydelse och hur du testar.","datePublished":"2026-10-30","dateModified":"2026-10-30","inLanguage":"sv-SE","mainEntityOfPage":{"@type":"WebPage","@id":"https://teknolojici15.com/sv/yapay-zeka/kendi-skillini-yaz/"},"isPartOf":{"@id":"https://teknolojici15.com/sv/#site"},"url":"https://teknolojici15.com/sv/yapay-zeka/kendi-skillini-yaz/","image":"https://teknolojici15.com/img/kapak/sv/gen-kendi-skillini-yaz.webp","author":{"@type":"Organization","@id":"https://teknolojici15.com/#org","name":"Teknolojici15","url":"https://teknolojici15.com/"},"publisher":{"@type":"Organization","@id":"https://teknolojici15.com/#org","name":"Teknolojici15","url":"https://teknolojici15.com/","logo":"https://teknolojici15.com/img/brand/icon-512.png","sameAs":["https://www.instagram.com/teknolojici15/"]},"articleSection":"AI","citation":[{"@type":"CreativeWork","name":"Agent Skills Specification (agentskills.io)","url":"https://agentskills.io/specification"},{"@type":"CreativeWork","name":"Optimizing skill descriptions (agentskills.io)","url":"https://agentskills.io/skill-creation/optimizing-descriptions"},{"@type":"CreativeWork","name":"Skill authoring best practices (Claude Platform Docs)","url":"https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices"},{"@type":"CreativeWork","name":"Extend Claude with skills (Claude Code Docs)","url":"https://code.claude.com/docs/en/skills"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startsida","item":"https://teknolojici15.com/sv/"},{"@type":"ListItem","position":2,"name":"AI","item":"https://teknolojici15.com/sv/yapay-zeka/"},{"@type":"ListItem","position":3,"name":"Skriv din egen skill: din första färdighet steg för steg med SKILL.md","item":"https://teknolojici15.com/sv/yapay-zeka/kendi-skillini-yaz/"}]}</script>
+<meta property="article:published_time" content="2026-10-30"><meta property="article:section" content="AI">
+<meta name="t15:kind" content="ai"><meta name="t15:slug" content="kendi-skillini-yaz"><meta name="google-adsense-account" content="ca-pub-8049650415512136">
+<script src="/js/g.js?v=440e75b2"></script>
+</head>
+<body class="post post--manual">
+<a class="skip" href="#icerik">Hoppa till innehållet</a>
+<span data-sc-progress></span><div class="sc-grain" aria-hidden="true"></div><div class="scan" aria-hidden="true"></div>
+<header class="bar">
+  <a class="bar__mark notranslate" translate="no" href="/sv/" aria-label="Teknolojici15 startsida"><img src="/img/brand/mark.png" width="36" height="40" alt=""><span>TEKNOLOJİCİ<b>15</b></span></a>
+  <nav class="bar__nav" aria-label="Huvudmeny">
+    <a href="/sv/#haberler">Nyheter</a>
+    <a class="bar__news" href="/sv/#yol">Vägen till 2026</a>
+    <a class="bar__ai" href="/sv/yapay-zeka/" aria-current="page">AI</a>
+    <a href="/sv/#dizin">Alla artiklar</a>
+    <a class="bar__ig" href="https://www.instagram.com/teknolojici15/" target="_blank" rel="noopener noreferrer">Instagram</a>
+    <details class="lang notranslate" translate="no">
+    <summary aria-label="Välj språk (9)"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></svg><span>SV</span></summary>
+    <div class="lang__panel">
+      <p class="lang__k">SPRÅK · LANGUAGE · 9</p>
+      <ul class="lang__list"><li><a href="/yapay-zeka/kendi-skillini-yaz/" lang="tr-TR" hreflang="tr-TR" data-l="tr">Türkçe <small>original</small></a></li><li><a href="/en/yapay-zeka/kendi-skillini-yaz/" lang="en" hreflang="en" data-l="en">English</a></li><li><a href="/de/yapay-zeka/kendi-skillini-yaz/" lang="de-DE" hreflang="de-DE" data-l="de">Deutsch</a></li><li><a href="/fr/yapay-zeka/kendi-skillini-yaz/" lang="fr-FR" hreflang="fr-FR" data-l="fr">Français</a></li><li><a href="/it/yapay-zeka/kendi-skillini-yaz/" lang="it-IT" hreflang="it-IT" data-l="it">Italiano</a></li><li><a href="/nl/yapay-zeka/kendi-skillini-yaz/" lang="nl-NL" hreflang="nl-NL" data-l="nl">Nederlands</a></li><li><a href="/sv/yapay-zeka/kendi-skillini-yaz/" lang="sv-SE" hreflang="sv-SE" data-l="sv" aria-current="true" class="is-current">Svenska</a></li><li><a href="/ar/yapay-zeka/kendi-skillini-yaz/" lang="ar" hreflang="ar" data-l="ar">العربية</a></li><li><a href="/ja/yapay-zeka/kendi-skillini-yaz/" lang="ja-JP" hreflang="ja-JP" data-l="ja">日本語</a></li></ul>
+      <p class="lang__note">Alla språk är översatta inom själva sajten. Originaltexten är på turkiska.</p>
+    </div>
+  </details>
+  </nav>
+</header>
+<main id="icerik" class="post__wrap">
+  
+  <nav class="crumbs" aria-label="Plats"><a href="/sv/">Startsida</a><span aria-hidden="true">/</span><a href="/sv/yapay-zeka/">AI</a><span aria-hidden="true">/</span><span aria-current="page">Skriv din egen skill: din första färdighet steg för steg med SKILL.md</span></nav>
+  <header class="post__head" data-sc-in data-sc-stagger="50">
+    <p class="label"><span>2026</span><span>AI</span><span>1 024</span><span>5 min</span></p>
+    <h1 class="post__h">Skriv din egen skill: din första färdighet steg för steg med SKILL.md</h1>
+    <p class="post__lede">En mapp, en SKILL.md och en väl skriven beskrivning. Stegen för att skriva din egen Agent Skill, beskrivningsfältets betydelse och hur du testar.</p>
+    <p class="post__meta"><time datetime="2026-10-30">30 oktober 2026</time></p>
+    <div class="sharetop" role="group" aria-label="Dela"><span class="sharetop__k">Dela</span><a class="sharetop__a share__a--wa" href="https://wa.me/?text=*Skriv%20din%20egen%20skill%3A%20din%20f%C3%B6rsta%20f%C3%A4rdighet%20steg%20f%C3%B6r%20steg%20med%20SKILL.md*%0A%0AEn%20mapp%2C%20en%20SKILL.md%20och%20en%20v%C3%A4l%20skriven%20beskrivning.%20Stegen%20f%C3%B6r%20att%20skriva%20din%20egen%20Agent%20Skill%2C%20beskrivningsf%C3%A4ltets%20betydelse%20och%20hur%20du%20testar.%0A%0Ahttps%3A%2F%2Fteknolojici15.com%2Fsv%2Fyapay-zeka%2Fkendi-skillini-yaz%2F" target="_blank" rel="noopener noreferrer nofollow">WhatsApp</a><a class="sharetop__a share__a--x" href="https://x.com/intent/post?url=https%3A%2F%2Fteknolojici15.com%2Fsv%2Fyapay-zeka%2Fkendi-skillini-yaz%2F&amp;text=Skriv%20din%20egen%20skill%3A%20din%20f%C3%B6rsta%20f%C3%A4rdighet%20steg%20f%C3%B6r%20steg%20med%20SKILL.md%0A%0A%23teknolojici15%20%23AI" target="_blank" rel="noopener noreferrer nofollow">X</a><a class="sharetop__a share__a--fb" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fteknolojici15.com%2Fsv%2Fyapay-zeka%2Fkendi-skillini-yaz%2F" target="_blank" rel="noopener noreferrer nofollow">Facebook</a><button type="button" class="sharetop__a share__copy" data-url="https://teknolojici15.com/sv/yapay-zeka/kendi-skillini-yaz/" data-done="Kopierad!">Kopiera länk</button></div>
+  </header>
+  <div class="post__grid">
+    <aside class="post__side">
+      <div class="sleeve sleeve--img"><img src="/img/kapak/sv/gen-kendi-skillini-yaz.webp" width="720" height="1280" alt="Skriv din egen skill: din första färdighet steg för steg med SKILL.md: @teknolojici15 videoomslag" fetchpriority="high" decoding="async"><span class="sleeve__spine" aria-hidden="true">2026</span></div><div class="spec"><span class="spec__k">KAPITEL</span><span class="spec__v">02</span><span class="spec__k">NYCKEL</span><span class="spec__v spec__v--sm">1 024</span></div>
+    </aside>
+    <article class="prose">
+      <p>Du behöver inte vara programmerare för att skriva en skill. I sin enklaste form räcker en mapp med en enda textfil. Men skillnaden mellan en skill som fungerar bra och en som aldrig utlöses ligger ofta i en enda mening: beskrivningen. I den här artikeln skriver vi en liten men riktig skill från grunden.</p>
+<h2>Steg 1: Skapa mappen och SKILL.md</h2>
+<p>Enligt specifikationen för Agent Skills är en skill en mapp med minst en SKILL.md-fil. Allra först i filen finns YAML-frontmatter, och två fält är obligatoriska:</p>
+<ul>
+<li><strong>name:</strong> Högst 64 tecken. Bara gemener, siffror och bindestreck. Får inte börja eller sluta med bindestreck, får inte innehålla två bindestreck i rad och måste vara samma som mappens namn. Claudes dokumentation anger dessutom att orden &quot;anthropic&quot; och &quot;claude&quot; inte får användas i namnet.</li>
+<li><strong>description:</strong> Får inte vara tom, högst 1 024 tecken. Den ska beskriva vad skillen gör och när den ska användas.</li>
+</ul>
+<p>Det finns också valfria fält (license, compatibility, metadata och det experimentella allowed-tools), men de behövs inte för de flesta skills.</p>
+<h2>Steg 2: Skriv beskrivningen med omsorg</h2>
+<p>Varför är beskrivningen så viktig? För att agenten vid start bara läser namnet och beskrivningen på varje skill. Med agentskills.ios ord vilar &quot;hela bördan&quot; av utlösningen på beskrivningen. Om beskrivningen inte säger när jobbet behövs sträcker sig agenten inte efter den skillen.</p>
+<p>Källornas råd kan sammanfattas så här:</p>
+<ul>
+<li>Skriv både <strong>vad den gör</strong> och <strong>när den ska användas</strong>.</li>
+<li>Claudes dokumentation rekommenderar att beskrivningen skrivs i <strong>tredje person</strong>, eftersom den läggs in i systemprompten (&quot;Bearbetar Excel-filer&quot;, inte &quot;Jag kan hjälpa dig&quot;).</li>
+<li>agentskills.io rekommenderar att du också uttryckligen listar fall där användaren inte nämner området vid namn.</li>
+<li>Håll den kort: några meningar, högst ett kort stycke. Claude Code kapar beskrivningen vid 1 536 tecken i listan, så det viktigaste användningsfallet ska stå först.</li>
+</ul>
+<h2>Steg 3: Håll innehållet kort och skriptet smart</h2>
+<p>Låt oss som exempel tänka oss en skill som följer den här bloggens egen skrivregel: inga långa tankstreck (em dash) eller korta tankstreck (en dash) i texten. Mappstrukturen kan se ut så här:</p>
+<pre><code>tire-denetimi/
+├── SKILL.md
+└── scripts/
+    └── tire_bul.py
+</code></pre>
+<p>SKILL.md-filen är så här kort:</p>
+<pre><code class="language-markdown">---
+name: tire-denetimi
+description: Türkçe blog yazılarında uzun tire (U+2014) ve orta tire (U+2013) kullanımını bulur ve düzeltme önerir. Kullanıcı bir Markdown yazısını yayına hazırlarken, &quot;tireleri kontrol et&quot;, &quot;yazım kurallarına uyuyor mu&quot; dediğinde ya da adını anmasa da yayın öncesi son kontrol istediğinde kullanılır.
+---
+
+# Tire denetimi
+
+1. `python scripts/tire_bul.py &lt;dosya.md&gt;` komutunu çalıştır.
+2. Çıktıdaki her satır için tireyi nokta, virgül, iki nokta veya parantezle değiştirmeyi öner.
+3. Anlamı değiştirme. Emin olmadığın satırları kullanıcıya sor.
+4. Sonunda kaç satır düzelttiğini tek cümleyle bildir.
+</code></pre>
+<p>Claudes dokumentation ser kontextfönstret som en &quot;gemensam resurs&quot; och rekommenderar att du bara lägger till information som modellen inte redan kan. Innehållet bör hållas under 500 rader. Långa referenstexter ska flyttas till separata filer, och SKILL.md ska länka till dem på bara en nivå.</p>
+<p>Regeln för skript är också tydlig: &quot;lös problemet, skicka det inte vidare&quot;. Skriptet ska alltså hantera felfall själv och inte skrivas med resonemanget &quot;låt det krascha, Claude hittar en lösning&quot;. När skriptet körs hamnar inte koden i kontexten, bara dess utdata. Det gör skriptet mer pålitligt än instruktioner för uppgifter som upprepas och inte tål fel.</p>
+<aside class="note-box" role="note"><span class="note-box__tag" aria-hidden="true">OBS</span><p><strong class="note-box__h">Visste du det?</strong> I Claude Code har de gamla &quot;anpassade snedstreckskommandona&quot; slagits ihop med skills. Filen .claude/commands/deploy.md och filen .claude/skills/deploy/SKILL.md skapar samma kommando /deploy. Om du inte vill att en skill ska utlösas automatiskt kan du lägga till disable-model-invocation: true i frontmatter och bara anropa den manuellt.</p>
+</aside><h2>Steg 4: Testa, och testa sedan igen</h2>
+<p>Claudes guide för bästa praxis rekommenderar att du förbereder utvärderingsscenarier innan du skriver långa dokument, och checklistan före publicering innehåller minst tre utvärderingar samt test separat på modellerna Haiku, Sonnet och Opus. Skälet är enkelt: en instruktion som fungerar perfekt på Opus kan behöva fler detaljer för Haiku.</p>
+<p>För att testa utlösningen är agentskills.ios förslag konkret: förbered cirka 20 exempel på användarmeddelanden. Av dem bör 8 till 10 utlösa skillen och 8 till 10 inte göra det. De mest värdefulla negativa exemplen är de som &quot;nästan träffar&quot;, alltså meddelanden som delar samma ord men ber om något annat. Eftersom modellens beteende inte är detsamma varje gång rekommenderas att köra varje meddelande flera gånger (3 till att börja med) och titta på hur ofta skillen utlöses.</p>
+<div class="tbl-wrap"><table>
+<thead>
+<tr>
+<th>Dålig beskrivning</th>
+<th>Bra beskrivning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>&quot;Hjälper till med PDF:er.&quot;</td>
+<td>Säger vad den gör och när den ska användas</td>
+</tr>
+<tr>
+<td>Bara tekniska detaljer</td>
+<td>Beskriver användarens avsikt</td>
+</tr>
+<tr>
+<td>Täcker allt</td>
+<td>Anger också vad den inte gör</td>
+</tr>
+</tbody></table>
+</div><p>Installationen är också enkel: i Claude Code räcker det att lägga mappen under ~/.claude/skills/ (personligt) eller i projektets .claude/skills/-mapp. Claude Code bevakar de här mapparna och upptäcker ändringar i samma session utan omstart. På claude.ai kan du ladda upp skillen som en zip-fil i inställningarna.</p>
+<p>Vilken av dina upprepade uppgifter skulle din första skill automatisera?</p>
+
+      <section class="sources" aria-labelledby="kaynak-h"><h2 id="kaynak-h">Källor</h2><ol><li><a href="https://agentskills.io/specification" target="_blank" rel="noopener noreferrer">Agent Skills Specification (agentskills.io)</a></li><li><a href="https://agentskills.io/skill-creation/optimizing-descriptions" target="_blank" rel="noopener noreferrer">Optimizing skill descriptions (agentskills.io)</a></li><li><a href="https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices" target="_blank" rel="noopener noreferrer">Skill authoring best practices (Claude Platform Docs)</a></li><li><a href="https://code.claude.com/docs/en/skills" target="_blank" rel="noopener noreferrer">Extend Claude with skills (Claude Code Docs)</a></li></ol></section>
+      <section class="share" aria-labelledby="share-h"><p class="share__eyebrow">Dela</p><h2 id="share-h" class="share__h">Vem behöver veta det här?</h2><p class="share__sub">Skicka det till en vän, familjen eller gruppchatten. Ett tryck räcker.</p><ul class="share__list"><li hidden class="share__nat share__nat--main"><button type="button" class="share__a share__a--main" data-url="https://teknolojici15.com/sv/yapay-zeka/kendi-skillini-yaz/" data-title="Skriv din egen skill: din första färdighet steg för steg med SKILL.md" data-text="En mapp, en SKILL.md och en väl skriven beskrivning. Stegen för att skriva din egen Agent Skill, beskrivningsfältets betydelse och hur du testar."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Dela nu</span></button></li><li><a class="share__a share__a--wa" href="https://wa.me/?text=*Skriv%20din%20egen%20skill%3A%20din%20f%C3%B6rsta%20f%C3%A4rdighet%20steg%20f%C3%B6r%20steg%20med%20SKILL.md*%0A%0AEn%20mapp%2C%20en%20SKILL.md%20och%20en%20v%C3%A4l%20skriven%20beskrivning.%20Stegen%20f%C3%B6r%20att%20skriva%20din%20egen%20Agent%20Skill%2C%20beskrivningsf%C3%A4ltets%20betydelse%20och%20hur%20du%20testar.%0A%0Ahttps%3A%2F%2Fteknolojici15.com%2Fsv%2Fyapay-zeka%2Fkendi-skillini-yaz%2F" target="_blank" rel="noopener noreferrer nofollow"><span>WhatsApp</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8M9 8h7v7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li><li><button type="button" class="share__a share__a--ig share__ig" data-img="/img/kapak/sv/gen-kendi-skillini-yaz.webp" data-file="kendi-skillini-yaz" data-caption="Skriv din egen skill: din första färdighet steg för steg med SKILL.md
+
+En mapp, en SKILL.md och en väl skriven beskrivning. Stegen för att skriva din egen Agent Skill, beskrivningsfältets betydelse och hur du testar.
+
+Hela nyheten: https://teknolojici15.com/sv/yapay-zeka/kendi-skillini-yaz/
+
+#teknolojici15 #AI #teknik #tekniknyheter" aria-haspopup="dialog"><span>Instagram</span></button></li><li><a class="share__a share__a--x" href="https://x.com/intent/post?url=https%3A%2F%2Fteknolojici15.com%2Fsv%2Fyapay-zeka%2Fkendi-skillini-yaz%2F&amp;text=Skriv%20din%20egen%20skill%3A%20din%20f%C3%B6rsta%20f%C3%A4rdighet%20steg%20f%C3%B6r%20steg%20med%20SKILL.md%0A%0A%23teknolojici15%20%23AI" target="_blank" rel="noopener noreferrer nofollow"><span>X</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8M9 8h7v7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li><li><a class="share__a share__a--fb" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fteknolojici15.com%2Fsv%2Fyapay-zeka%2Fkendi-skillini-yaz%2F" target="_blank" rel="noopener noreferrer nofollow"><span>Facebook</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8M9 8h7v7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li><li><a class="share__a share__a--li" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fteknolojici15.com%2Fsv%2Fyapay-zeka%2Fkendi-skillini-yaz%2F" target="_blank" rel="noopener noreferrer nofollow"><span>LinkedIn</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8M9 8h7v7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li><li><a class="share__a share__a--tg" href="https://t.me/share/url?url=https%3A%2F%2Fteknolojici15.com%2Fsv%2Fyapay-zeka%2Fkendi-skillini-yaz%2F&amp;text=**Skriv%20din%20egen%20skill%3A%20din%20f%C3%B6rsta%20f%C3%A4rdighet%20steg%20f%C3%B6r%20steg%20med%20SKILL.md**%0A%0AEn%20mapp%2C%20en%20SKILL.md%20och%20en%20v%C3%A4l%20skriven%20beskrivning.%20Stegen%20f%C3%B6r%20att%20skriva%20din%20egen%20Agent%20Skill%2C%20beskrivningsf%C3%A4ltets%20betydelse%20och%20hur%20du%20testar." target="_blank" rel="noopener noreferrer nofollow"><span>Telegram</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8M9 8h7v7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li><li><a class="share__a share__a--mail" href="mailto:?subject=Skriv%20din%20egen%20skill%3A%20din%20f%C3%B6rsta%20f%C3%A4rdighet%20steg%20f%C3%B6r%20steg%20med%20SKILL.md&amp;body=En%20mapp%2C%20en%20SKILL.md%20och%20en%20v%C3%A4l%20skriven%20beskrivning.%20Stegen%20f%C3%B6r%20att%20skriva%20din%20egen%20Agent%20Skill%2C%20beskrivningsf%C3%A4ltets%20betydelse%20och%20hur%20du%20testar.%0A%0Ahttps%3A%2F%2Fteknolojici15.com%2Fsv%2Fyapay-zeka%2Fkendi-skillini-yaz%2F" rel="noopener noreferrer nofollow"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg><span>E-mail</span></a></li><li><button type="button" class="share__a share__copy" data-url="https://teknolojici15.com/sv/yapay-zeka/kendi-skillini-yaz/" data-done="Kopierad!"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1.2 1.2M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><span>Kopiera länk</span></button></li></ul><dialog class="igkit" aria-labelledby="igkit-h"><div class="igkit__in">
+    <figure class="igkit__post"><figcaption class="igkit__user"><img src="/img/brand/icon-192.png" width="32" height="32" alt=""><b>teknolojici15</b></figcaption><img class="igkit__img" src="/img/kapak/sv/gen-kendi-skillini-yaz.webp" width="720" height="1280" alt="Skriv din egen skill: din första färdighet steg för steg med SKILL.md" loading="lazy"></figure>
+    <div class="igkit__side"><h2 id="igkit-h">Dela på Instagram</h2><ol class="igkit__steps"><li>Ladda ner omslagsbilden (9:16, passar för Stories och Reels).</li><li>Kopiera bildtexten.</li><li>Skapa en ny Story eller ett inlägg i Instagram, välj bilden och klistra in texten.</li></ol>
+      <label class="igkit__lab" for="igkit-cap">Bildtext</label><textarea id="igkit-cap" class="igkit__cap" rows="11" readonly>Skriv din egen skill: din första färdighet steg för steg med SKILL.md
+
+En mapp, en SKILL.md och en väl skriven beskrivning. Stegen för att skriva din egen Agent Skill, beskrivningsfältets betydelse och hur du testar.
+
+Hela nyheten: https://teknolojici15.com/sv/yapay-zeka/kendi-skillini-yaz/
+
+#teknolojici15 #AI #teknik #tekniknyheter</textarea>
+      <div class="igkit__btns"><button type="button" class="share__a igkit__dl">Ladda ner bild</button><button type="button" class="share__a igkit__copy" data-done="Kopierad!">Kopiera bildtext</button><a class="share__a igkit__open" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer nofollow">Öppna Instagram</a></div>
+      <button type="button" class="igkit__x" aria-label="Stäng">×</button></div></div></dialog></section>
+    </article>
+  </div>
+  
+  <nav class="pager" aria-label="Navigera i handboken">
+    <a class="pager__a" href="/sv/yapay-zeka/skill-nedir/" rel="prev"><small>Föregående kapitel</small><span>Vad är en skill? AI-agenternas nya &quot;färdighetsmappar&quot;</span></a>
+    <a class="pager__a pager__a--next" href="/sv/yapay-zeka/belge-skilleri-docx-xlsx-pptx-pdf/" rel="next"><small>Nästa kapitel</small><span>Dokumentskills: lär agenten Word, Excel, PowerPoint och PDF</span></a>
+  </nav>
+  <section class="more" aria-labelledby="more-h">
+    <h2 id="more-h" class="more__h">Från handboken</h2>
+    <ul class="more__list"><li><a href="/sv/yapay-zeka/skill-nedir/"><p class="label"><span>2026</span><span>AI</span><span>3 NIVÅER</span><span>5 min</span></p><span>Vad är en skill? AI-agenternas nya &quot;färdighetsmappar&quot;</span></a></li><li><a href="/sv/yapay-zeka/belge-skilleri-docx-xlsx-pptx-pdf/"><p class="label"><span>2026</span><span>AI</span><span>4 DOKUMENT</span><span>5 min</span></p><span>Dokumentskills: lär agenten Word, Excel, PowerPoint och PDF</span></a></li><li><a href="/sv/yapay-zeka/tasarim-ve-web-skilleri/"><p class="label"><span>2026</span><span>AI</span><span>10 TEMAN</span><span>5 min</span></p><span>Skills för design och webb: för gränssnitt som inte luktar mall</span></a></li></ul>
+  </section>
+</main>
+<footer class="foot">
+  <p class="foot__mark notranslate" translate="no"><img src="/img/brand/mark.png" width="36" height="40" alt=""><span>TEKNOLOJİCİ<b>15</b></span></p>
+  <p>Teknikhistoriens &quot;det visste du inte&quot;-ögonblick. Varje artikel med källor.</p>
+  <p class="foot__links"><a href="/sv/">Startsida</a><a href="/sv/haber/">Dagens nyheter</a><a href="/sv/yapay-zeka/">Guide till AI-skills</a><a href="/sv/#dizin">Alla artiklar</a><a href="/feed.xml">RSS</a><a href="https://www.instagram.com/teknolojici15/" target="_blank" rel="noopener noreferrer">@teknolojici15</a><a href="/hakkimizda/">Hakkımızda</a><a href="/iletisim/">İletişim</a><a href="/sv/gizlilik/">Integritet</a><a href="#" data-cookie-settings hidden>Cookie-inställningar</a></p>
+</footer>
+<div class="deck" data-mode="page" role="region" aria-label="Bandräknare">
+  <span class="deck__reels" aria-hidden="true"><i></i><i></i></span>
+  <span class="deck__led"><small>ÅR</small><output class="deck__year" aria-live="polite">2026</output></span>
+  <span class="deck__title" aria-hidden="true"><span>Skriv din egen skill: din första färdighet steg för steg med SKILL.md</span></span>
+  <span class="deck__btns"><a class="deck__btn" href="/sv/yapay-zeka/skill-nedir/" data-deck="prev" aria-label="Föregående band: Vad är en skill? AI-agenternas nya &quot;färdighetsmappar&quot;"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 6 3 12l8 6zM21 6l-8 6 8 6z"/></svg></a><a class="deck__btn" href="/sv/yapay-zeka/belge-skilleri-docx-xlsx-pptx-pdf/" data-deck="next" aria-label="Nästa band: Dokumentskills: lär agenten Word, Excel, PowerPoint och PDF"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m13 6 8 6-8 6zM3 6l8 6-8 6z"/></svg></a></span>
+</div>
+<script src="/sc/scrollcraft.js?v=f7d603e8" defer></script><script src="/js/site.js?v=e9f22677" defer></script>
+</body></html>
