@@ -1,0 +1,57 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><link rel="stylesheet" href="../base.css">
+<style>
+.cv{--bg:#1A0633;--ink:#FFF0FB;--acc:#FF4FD8;background:linear-gradient(#12002A 0%,#3A0A5E 52%,#12002A 52.1%,#0A0018 100%)}
+.k{position:absolute;left:56px;top:196px;color:#3BE8FF}
+.t{position:absolute;left:56px;right:56px;top:262px;font-size:104px;color:#FFF0FB;text-shadow:0 0 22px rgb(255 79 216/.6)}
+.t em{font-style:normal;color:#FFD84F;display:block}
+.art{position:absolute;left:0;top:560px;width:1080px;height:1040px}
+.st{color:#FFD84F;right:64px;top:1640px;font-size:62px;background:rgb(18 0 42/.92);transform:rotate(-7deg)}
+.cv__foot{color:#FFF0FB}
+.lb{font-family:V,monospace;font-size:42px;letter-spacing:2px}
+[dir=rtl]{letter-spacing:0!important}
+</style></head><body><div class="cv">
+<div class="cv__top"><div class="cv__brand"><img src="../../../public/img/brand/mark.png">TEKNOLOJİCİ<b>15</b></div><div class="cv__tag">GÜNÜN HABERİ</div></div>
+<div class="cv__kicker k">2026 · AJAN VERİSİ</div>
+<div class="cv__title t">YZ AJANLARI <em>VERİ PAYLAŞACAK</em></div>
+<svg class="art" viewBox="0 0 1080 1040">
+  <defs>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFD84F"/><stop offset="1" stop-color="#FF4FD8"/></linearGradient>
+    <filter id="gl"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <clipPath id="sc"><rect x="290" y="80" width="500" height="250"/></clipPath>
+  </defs>
+  <!-- synth sun -->
+  <g clip-path="url(#sc)"><circle cx="540" cy="330" r="250" fill="url(#sun)"/>
+  <g fill="#3A0A5E"><rect x="290" y="210" width="500" height="10"/><rect x="290" y="250" width="500" height="16"/><rect x="290" y="292" width="500" height="22"/></g></g>
+  <!-- perspective grid floor -->
+  <g stroke="#FF4FD8" stroke-width="3" opacity=".7">
+    <line x1="0" y1="400" x2="1080" y2="400"/><line x1="0" y1="450" x2="1080" y2="450"/><line x1="0" y1="520" x2="1080" y2="520"/><line x1="0" y1="620" x2="1080" y2="620"/><line x1="0" y1="760" x2="1080" y2="760"/><line x1="0" y1="960" x2="1080" y2="960"/>
+    <line x1="540" y1="400" x2="540" y2="1040"/><line x1="440" y1="400" x2="140" y2="1040"/><line x1="640" y1="400" x2="940" y2="1040"/><line x1="340" y1="400" x2="-260" y2="1040"/><line x1="740" y1="400" x2="1340" y2="1040"/>
+  </g>
+  <!-- central data cube -->
+  <g transform="translate(540 640)" filter="url(#gl)">
+    <path d="M0 -130 L130 -60 L0 10 L-130 -60 Z" fill="#3BE8FF"/>
+    <path d="M-130 -60 L0 10 L0 160 L-130 90 Z" fill="#1A8FB8"/>
+    <path d="M130 -60 L0 10 L0 160 L130 90 Z" fill="#0E5C80"/>
+    <text x="0" y="-44" text-anchor="middle" font-family="V,monospace" font-size="64" fill="#12002A">{ }</text>
+  </g>
+  <!-- four generic robot heads -->
+  <g id="bots" stroke-width="7" fill="#12002A">
+    <g transform="translate(150 470)"><rect x="-80" y="-70" width="160" height="130" rx="26" stroke="#FFD84F"/><circle cx="-34" cy="-8" r="18" fill="#FFD84F"/><circle cx="34" cy="-8" r="18" fill="#FFD84F"/><line x1="0" y1="-70" x2="0" y2="-104" stroke="#FFD84F"/><circle cx="0" cy="-112" r="12" fill="#FFD84F" stroke="none"/></g>
+    <g transform="translate(930 470)"><rect x="-80" y="-70" width="160" height="130" rx="26" stroke="#3BE8FF"/><rect x="-52" y="-22" width="104" height="26" rx="13" fill="#3BE8FF"/><line x1="0" y1="-70" x2="0" y2="-104" stroke="#3BE8FF"/><circle cx="0" cy="-112" r="12" fill="#3BE8FF" stroke="none"/></g>
+    <g transform="translate(150 900)"><rect x="-80" y="-70" width="160" height="130" rx="26" stroke="#3BE8FF"/><rect x="-46" y="-28" width="30" height="30" fill="#3BE8FF"/><rect x="16" y="-28" width="30" height="30" fill="#3BE8FF"/><line x1="0" y1="-70" x2="0" y2="-104" stroke="#3BE8FF"/><circle cx="0" cy="-112" r="12" fill="#3BE8FF" stroke="none"/></g>
+    <g transform="translate(930 900)"><rect x="-80" y="-70" width="160" height="130" rx="26" stroke="#FFD84F"/><circle cx="-34" cy="-8" r="22" fill="none" stroke="#FFD84F"/><circle cx="34" cy="-8" r="22" fill="none" stroke="#FFD84F"/><line x1="0" y1="-70" x2="0" y2="-104" stroke="#FFD84F"/><circle cx="0" cy="-112" r="12" fill="#FFD84F" stroke="none"/></g>
+  </g>
+  <!-- data links -->
+  <g fill="none" stroke="#FF4FD8" stroke-width="8" stroke-dasharray="18 14" filter="url(#gl)">
+    <path d="M235 490 L410 600"/><path d="M845 490 L670 600"/><path d="M235 880 L410 740"/><path d="M845 880 L670 740"/>
+  </g>
+  <!-- data packets -->
+  <g class="lb">
+    <rect x="280" y="816" width="520" height="68" rx="10" fill="#12002A" stroke="#FFD84F" stroke-width="4"/>
+    <text x="540" y="866" text-anchor="middle" fill="#FFD84F">BECERİ · HAFIZA · EKLENTİ</text>
+  </g>
+  <text x="540" y="1010" text-anchor="middle" font-family="A" font-weight="900" font-size="110" fill="#FFF0FB" filter="url(#gl)">4 ŞİRKET</text>
+</svg>
+<div class="cv__stamp st">SONUNDA!</div>
+<div class="cv__foot">Diğer şirketler de davetli 🤝</div>
+</div></body></html>
