@@ -1,0 +1,65 @@
+# main'e her push'ta siteyi derler ve çıktıyı deploy dalına yazar.
+# Sunucu (cPanel) deploy dalını cron ile çeker, böylece yayın tek adıma iner.
+name: Derle ve deploy dalını güncelle
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: deploy-dali
+  cancel-in-progress: false
+
+jobs:
+  derle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+
+      - run: npm ci
+      - run: npm run build
+
+      - name: Çıktıyı doğrula
+        run: |
+          set -e
+          test -f dist/index.html
+          test -f dist/.htaccess
+          # hiçbir sayfa Google'a doğrudan istek atmamalı: betikleri yalnızca
+          # izin verildikten sonra /js/g.js ekler (KVKK)
+          if grep -rl 'googletagmanager.com/gtag\|pagead2.googlesyndication.com/pagead/js' dist --include='*.html' | head -1 | grep -q .; then
+            echo "HATA: sayfalarda doğrudan Google betiği var" >&2
+            exit 1
+          fi
+
+      - name: deploy dalını güncelle
+        run: |
+          set -e
+          cat > dist/BUILD.md <<'EOF'
+          # deploy dalı
+
+          Bu dal otomatik üretilir: `main` dalına her push'ta GitHub Actions
+          `npm run build` çalıştırır ve `dist/` çıktısını buraya yazar.
+          Elle düzenlenmez; değişiklik `main` dalında yapılır.
+
+          Sunucu (cPanel, /home/reelkitc/teknolojici15.com) bu dalı cron ile çeker:
+
+              git fetch origin deploy && git reset --hard origin/deploy
+          EOF
+          cd dist
+          git init -q -b deploy
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git commit -q -m "Derlenmiş site: ${GITHUB_SHA:0:7}"
+          git push -q -f "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}" deploy
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
