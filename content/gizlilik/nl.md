@@ -16,10 +16,10 @@ Bezoekers uit de Europese Economische Ruimte, het Verenigd Koninkrijk en Zwitser
 
 ## Hosting
 
-De site wordt gehost bij Vercel, dat voor beveiliging en beheer kortstondig serverlogs kan bewaren.
+De site wordt in Türkiye gehost door DH Bulut Bilişim A.Ş. (Istanbul), dat voor beveiliging en beheer kortstondig serverlogs kan bewaren. Die logs blijven op servers in Türkiye en worden niet naar het buitenland doorgegeven.
 
 ## Contact
 
 Heb je vragen over privacy? Stuur een bericht naar [@teknolojici15](https://www.instagram.com/teknolojici15/) op Instagram.
 
-Laatst bijgewerkt: 1 november 2026
+Laatst bijgewerkt: 8 december 2026

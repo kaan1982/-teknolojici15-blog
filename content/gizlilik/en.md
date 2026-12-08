@@ -16,10 +16,10 @@ Visitors from the European Economic Area, the United Kingdom and Switzerland see
 
 ## Hosting
 
-The site is hosted on Vercel, which may keep short-lived server logs for security and operations.
+The site is hosted in Türkiye by DH Bulut Bilişim A.Ş. (İstanbul), which may keep short-lived server logs for security and operations. Those logs stay on servers in Türkiye and are not transferred abroad.
 
 ## Contact
 
 For privacy questions, message [@teknolojici15](https://www.instagram.com/teknolojici15/) on Instagram.
 
-Last updated: 1 November 2026
+Last updated: 8 December 2026

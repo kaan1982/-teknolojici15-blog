@@ -8,7 +8,7 @@ Kaan Veral (Teknolojici15). İletişim: [kaan.veral@gmail.com](mailto:kaan.veral
 
 Sitede üyelik, yorum, bülten ya da iletişim formu yoktur; adın, e-posta adresin veya telefon numaran istenmez ve toplanmaz. İşlenen veriler şunlardır:
 
-- **Sunucu kayıtları:** Sayfayı sana ulaştırmak için IP adresin, tarayıcı bilgin ve istek zamanı barındırma sağlayıcısının kayıtlarında kısa süre tutulur.
+- **Sunucu kayıtları:** Sayfayı sana ulaştırmak için IP adresin, tarayıcı bilgin ve istek zamanı barındırma sağlayıcısının kayıtlarında kısa süre tutulur. Site Türkiye'de barındırıldığı için bu kayıtlar yurt dışına çıkmaz.
 - **Dil tercihi:** Seçtiğin dil, tarayıcının yerel depolamasında (t15lang) saklanır. Bu bilgi cihazından çıkmaz.
 - **Ölçüm (Google Analytics 4):** Hangi sayfaların okunduğu, sayfada ne kadar kalındığı, ne kadar aşağı kaydırıldığı, hangi bağlantılara tıklandığı, cihaz türü, tarayıcı, dil, yaklaşık konum (ülke, şehir) ve çerez kimlikleri.
 - **Reklam (Google AdSense):** Reklam gösterimi ve ölçümü için çerezler ve çevrimiçi tanımlayıcılar.
@@ -28,7 +28,9 @@ Kişiselleştirilmiş reklamları [Google Reklam Ayarları](https://adssettings.
 
 ## Verilerin aktarılması
 
-Veriler, hizmeti sağlayan Google (ölçüm ve reklam) ve Vercel (barındırma) ile paylaşılır. Bu şirketlerin sunucuları Türkiye dışında, başta ABD ve Avrupa Birliği ülkelerinde bulunduğundan veriler yurt dışına aktarılır. Ölçüm ve reklam verilerinin aktarımı açık rızana (KVKK madde 9), barındırma kayıtlarının aktarımı ise bu sağlayıcıların standart veri koruma sözleşmelerine dayanır.
+Site, DH Bulut Bilişim A.Ş. tarafından Türkiye'de (İstanbul) barındırılır. Sunucu kayıtları Türkiye'deki sunucularda kalır; bu kayıtlar bakımından yurt dışına aktarım yapılmaz.
+
+Yurt dışına aktarılan tek veri grubu, ölçüm ve reklam verileridir: bunlar Google LLC ile paylaşılır ve Google'ın başta ABD olmak üzere Türkiye dışındaki sunucularında işlenir. Bu aktarım yalnızca açık rıza verdiğinde ve KVKK madde 9 kapsamında yapılır. İzin vermezsen Google'ın betikleri tarayıcına hiç yüklenmez ve Google'a hiçbir veri gitmez.
 
 ## Toplama yöntemi
 
@@ -36,7 +38,7 @@ Veriler, siteyi ziyaret ettiğinde tarayıcın aracılığıyla çerezler, yerel
 
 ## Onay ve çerez ayarları
 
-Türkiye, Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'den gelen ziyaretçilere bir izin penceresi gösterilir. İzin verilmeden ölçüm ve reklam çerezleri kullanılmaz. Seçimini istediğin zaman sayfanın altındaki "Çerez ayarları" bağlantısıyla değiştirebilirsin. Tarayıcının ayarlarından da çerezleri silebilir ya da engelleyebilirsin.
+Türkiye, Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'den gelen ziyaretçilere bir izin penceresi gösterilir. Türkiye'de izin verilene kadar Google Analytics ve AdSense betikleri sayfaya hiç yüklenmez; yani çerez kullanılmadığı gibi IP adresin de Google'a iletilmez. Reddedersen bu betikler hiç çalışmaz. Seçimini istediğin zaman sayfanın altındaki "Çerez ayarları" bağlantısıyla değiştirebilirsin. Tarayıcının ayarlarından da çerezleri silebilir ya da engelleyebilirsin.
 
 ## KVKK madde 11 kapsamındaki hakların
 
@@ -48,4 +50,4 @@ Başvurunu [kaan.veral@gmail.com](mailto:kaan.veral@gmail.com) adresine yazılı
 
 Gizlilikle ilgili soruların için [kaan.veral@gmail.com](mailto:kaan.veral@gmail.com) adresine e-posta gönderebilir ya da Instagram'da [@teknolojici15](https://www.instagram.com/teknolojici15/) hesabına yazabilirsin.
 
-Son güncelleme: 9 Kasım 2026
+Son güncelleme: 8 Aralık 2026

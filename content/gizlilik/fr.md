@@ -16,10 +16,10 @@ Les visiteurs de l'Espace économique européen, du Royaume-Uni et de la Suisse 
 
 ## Hébergement
 
-Le site est hébergé par Vercel, qui peut conserver des journaux de serveur de courte durée à des fins de sécurité et d'exploitation.
+Le site est hébergé en Türkiye par DH Bulut Bilişim A.Ş. (Istanbul), qui peut conserver des journaux de serveur de courte durée à des fins de sécurité et d'exploitation. Ces journaux restent sur des serveurs situés en Türkiye et ne sont pas transférés à l'étranger.
 
 ## Contact
 
 Pour toute question relative à la confidentialité, envoyez un message à [@teknolojici15](https://www.instagram.com/teknolojici15/) sur Instagram.
 
-Dernière mise à jour : 1er novembre 2026
+Dernière mise à jour : 8 décembre 2026

@@ -16,10 +16,10 @@ Besökare från Europeiska ekonomiska samarbetsområdet, Storbritannien och Schw
 
 ## Webbhotell
 
-Webbplatsen ligger hos Vercel, som kan spara kortlivade serverloggar av säkerhets- och driftskäl.
+Webbplatsen ligger i Türkiye hos DH Bulut Bilişim A.Ş. (Istanbul), som kan spara kortlivade serverloggar av säkerhets- och driftskäl. Loggarna stannar på servrar i Türkiye och överförs inte utomlands.
 
 ## Kontakt
 
 Har du frågor om integritet kan du skicka ett meddelande till [@teknolojici15](https://www.instagram.com/teknolojici15/) på Instagram.
 
-Senast uppdaterad: 1 november 2026
+Senast uppdaterad: 8 december 2026

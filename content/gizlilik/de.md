@@ -16,10 +16,10 @@ Besucher aus dem Europäischen Wirtschaftsraum, dem Vereinigten Königreich und 
 
 ## Hosting
 
-Die Website wird bei Vercel gehostet, das aus Sicherheits- und Betriebsgründen kurzzeitig Serverprotokolle speichern kann.
+Die Website wird in der Türkei von DH Bulut Bilişim A.Ş. (Istanbul) gehostet, das aus Sicherheits- und Betriebsgründen kurzzeitig Serverprotokolle speichern kann. Diese Protokolle verbleiben auf Servern in der Türkei und werden nicht ins Ausland übermittelt.
 
 ## Kontakt
 
 Bei Fragen zum Datenschutz schreiben Sie [@teknolojici15](https://www.instagram.com/teknolojici15/) auf Instagram eine Nachricht.
 
-Zuletzt aktualisiert: 1. November 2026
+Zuletzt aktualisiert: 8. Dezember 2026

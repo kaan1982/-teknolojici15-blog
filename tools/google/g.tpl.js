@@ -19,6 +19,27 @@
   gtag('set', 'ads_data_redaction', true);
   gtag('set', 'url_passthrough', true);
 
+  /* Google's own scripts are injected here, never by the page, and only where they may run.
+     In Türkiye nothing is requested until the visitor accepts, so no data - not even an IP
+     address - reaches Google first. Elsewhere Consent Mode above governs what is stored, and in
+     the EEA/UK/CH Google's certified CMP needs its script to show the message, so it loads. */
+  var ADS_ON = !!document.querySelector('meta[name="t15:ads"]'), loaded = false;
+  function hint(rel, href, co) { var l = document.createElement('link'); l.rel = rel; l.href = href; if (co) l.crossOrigin = 'anonymous'; document.head.appendChild(l); }
+  function loadGoogle() {
+    if (loaded) return; loaded = true;
+    if (GA) { var s = document.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA; document.head.appendChild(s); }
+    if (AD && ADS_ON) {
+      hint('preconnect', 'https://pagead2.googlesyndication.com', 1);
+      hint('preconnect', 'https://googleads.g.doubleclick.net', 1);
+      hint('preconnect', 'https://tpc.googlesyndication.com', 1);
+      hint('dns-prefetch', 'https://ep1.adtrafficquality.google');
+      var a = document.createElement('script'); a.async = true; a.crossOrigin = 'anonymous';
+      a.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' + AD;
+      document.head.appendChild(a);
+    }
+  }
+  if (!TR || choice === 'granted') loadGoogle();
+
   var meta = function (n) { var m = document.querySelector('meta[name="t15:' + n + '"]'); return m ? m.content : ''; };
   if (GA) {
     gtag('js', new Date());
@@ -29,7 +50,7 @@
   function ready(fn) { if (document.readyState !== 'loading') fn(); else document.addEventListener('DOMContentLoaded', fn); }
   ready(function () {
     /* ad units: fill each <ins class="adsbygoogle"> once */
-    if (AD) document.querySelectorAll('ins.adsbygoogle').forEach(function () { try { (w.adsbygoogle = w.adsbygoogle || []).push({}); } catch (e) {} });
+    if (AD && loaded) document.querySelectorAll('ins.adsbygoogle').forEach(function () { try { (w.adsbygoogle = w.adsbygoogle || []).push({}); } catch (e) {} });
 
     /* Auto ads: keep the fixed header bar and the bottom year deck clear of Google's anchor (sticky) ads,
        and measure auto-placed in-page ads like our own slots */
@@ -71,7 +92,11 @@
       var row = document.createElement('div'); row.className = 'consent__btns';
       [['granted', S[1], 'consent__btn consent__btn--ok'], ['denied', S[2], 'consent__btn']].forEach(function (o) {
         var b = document.createElement('button'); b.type = 'button'; b.className = o[2]; b.textContent = o[1];
-        b.addEventListener('click', function () { try { localStorage.setItem(KEY, o[0]); } catch (e) {} gtag('consent', 'update', ALL(o[0])); banner.hidden = true; });
+        b.addEventListener('click', function () {
+          try { localStorage.setItem(KEY, o[0]); } catch (e) {}
+          gtag('consent', 'update', ALL(o[0])); banner.hidden = true;
+          if (o[0] === 'granted') { loadGoogle(); if (AD) document.querySelectorAll('ins.adsbygoogle').forEach(function () { try { (w.adsbygoogle = w.adsbygoogle || []).push({}); } catch (e) {} }); }
+        });
         row.appendChild(b);
       });
       banner.appendChild(p); banner.appendChild(row); document.body.appendChild(banner);

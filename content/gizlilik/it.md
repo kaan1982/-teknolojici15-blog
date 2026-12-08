@@ -16,10 +16,10 @@ I visitatori provenienti dallo Spazio economico europeo, dal Regno Unito e dalla
 
 ## Hosting
 
-Il sito è ospitato su Vercel, che può conservare log del server di breve durata per motivi di sicurezza e operativi.
+Il sito è ospitato in Türkiye da DH Bulut Bilişim A.Ş. (Istanbul), che può conservare log del server di breve durata per motivi di sicurezza e operativi. Questi log restano su server in Türkiye e non vengono trasferiti all'estero.
 
 ## Contatti
 
 Per domande sulla privacy, invia un messaggio a [@teknolojici15](https://www.instagram.com/teknolojici15/) su Instagram.
 
-Ultimo aggiornamento: 1º novembre 2026
+Ultimo aggiornamento: 8 dicembre 2026
