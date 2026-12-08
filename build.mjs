@@ -686,6 +686,11 @@ AddDefaultCharset UTF-8
   RewriteBase /
   # certificate validation (AutoSSL/Let's Encrypt) must stay reachable over plain http
   RewriteRule ^\\.well-known/ - [L]
+  # the document root is a git checkout of the deploy branch: never serve its metadata,
+  # this file, or the backups a deployment leaves behind
+  RewriteRule ^\\.git(/|$) - [R=404,L]
+  RewriteRule ^\\.htaccess - [R=404,L]
+  RewriteRule \\.(bak|yedek|orig|save|swp)$ - [R=404,L]
   # force https
   RewriteCond %{HTTPS} !=on
   RewriteCond %{HTTP:X-Forwarded-Proto} !=https
